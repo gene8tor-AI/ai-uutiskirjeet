@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="fi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI-uutiset — erikoiskatsaus 3.12.2026</title><style>
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ body { font-family: 'Georgia', 'Times New Roman', serif; background-color: #f4f4f0; color: #1a1a1a; line-height: 1.7; }
+ .wrapper { max-width: 680px; margin: 40px auto; background: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.10); }
+ .header { background: linear-gradient(135deg, #1b3a5c 0%, #0d1b2a 100%); padding: 48px 40px 36px; text-align: center; }
+ .header .label { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #7db8e8; margin-bottom: 12px; }
+ .header h1 { font-size: 30px; font-weight: 700; color: #ffffff; line-height: 1.25; margin-bottom: 10px; }
+ .header .date { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 13px; color: #9dbdd8; letter-spacing: 1px; }
+ .intro { padding: 28px 40px 20px; border-bottom: 1px solid #e8e8e3; background: #fafaf8; }
+ .intro p { font-size: 15px; color: #444; font-style: italic; }
+ .section-label { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #245a91; padding: 28px 40px 0; }
+ .subsection { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 700; color: #0d1b2a; padding: 18px 40px 0; }
+ .region-note { padding: 12px 40px 4px; color: #555; font-size: 14px; font-style: italic; }
+ .article { padding: 20px 40px 24px; border-bottom: 1px solid #eeede8; }
+ .article:last-of-type { border-bottom: none; }
+ .article-meta { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #999; margin-bottom: 7px; }
+ .article h2 { font-size: 19px; font-weight: 700; color: #0d1b2a; margin-bottom: 10px; line-height: 1.3; }
+ .article p { font-size: 15px; color: #333; line-height: 1.75; }
+ .tag { display: inline-block; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; margin-bottom: 10px; }
+ .tag-uutinen { background: #e8f0fb; color: #2563c7; } .tag-tutkimus { background: #eaf6ee; color: #1a7c3e; } .tag-bisnes { background: #fef3e2; color: #b45309; } .tag-teknologia { background: #f3e8ff; color: #7c3aed; }
+ .highlight-box { margin: 0 40px 24px; padding: 20px 24px; background: #f0f6ff; border-left: 4px solid #2563c7; border-radius: 4px; } .highlight-box p { font-size: 14px; color: #1e3a6b; line-height: 1.7; }
+ .section-divider { height: 3px; background: linear-gradient(90deg, #0d1b2a, #7db8e8, #0d1b2a); margin: 4px 0; opacity: 0.15; }
+ .footer { background: #0d1b2a; padding: 28px 40px; text-align: center; } .footer p { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #7a94ae; line-height: 1.8; } .footer strong { color: #9dbdd8; }
+
+.article h2 a{color:inherit;text-decoration:none}.article p+p{margin-top:10px}.note{padding:20px 40px;font-size:14px;background:#fafaf8} h3.sub{padding:24px 40px 0;color:#1b3a5c}img.video{max-width:100%;height:auto;border-radius:6px;margin:12px 0}@media(max-width:600px){.wrapper{margin:0;border-radius:0}.article,.intro,.header,.note{padding:20px}.section-label,h3.sub{padding-left:20px;padding-right:20px}.highlight-box{margin:15px 20px}}
+.video img{max-width:100%;border-radius:6px}.limits{padding:24px 40px;background:#fff8e9}a{color:#245a91}h3{padding:20px 40px 0}@media(max-width:600px){.article,.intro,.limits{padding:20px}.wrapper{margin:0;border-radius:0}}</style></head><body><main class="wrapper">
+<header class="header"><div class="label">AI-uutiset · Erikoiskatsaus</div><h1>Avoimet mallit, agenttien valvonta ja tekoäly verkon reunalla</h1><div class="date">Torstai 3. joulukuuta 2026</div></header>
+<div class="intro"><p>Amazon julkaisi ladattavan ohjelmointimallin, AWS yrittää tehdä yritysten piiloon jääneet agentit näkyviksi, ja Nokia testaa tekoälyä stadionin mobiiliverkossa. Yhteinen kysymys: missä tekoäly kannattaa ajaa, kuka hallitsee sen oikeuksia ja mitä hyötyä siitä on käytännössä?</p></div>
+<h2 class="section-label">Mallit ja työkalut</h2>
+<article class="article"><span class="tag tag-uutinen">Julkaistu</span><div class="article-meta">Amazon · 1.12.2026</div><h2>1. Amazonin Ergo on ladattavissa, mutta ei kotikoneen malli</h2>
+<p>Amazon julkaisi Ergo 1.0:n ohjelmointiin ja monivaiheisiin työtehtäviin. Mallin painot eli sen oppimat numeeriset arvot ovat ladattavissa Amazonin omalla lisenssillä. Mallissa on kaikkiaan 1,1 biljoonaa parametria, joista noin 55 miljardia on käytössä kunkin tekstinpätkän käsittelyssä. Pieninkin Amazonin jakama painopaketti on noin 626 gigatavua. Mallia voi käyttää myös Amazon Bedrock -pilvipalvelussa.</p>
+<p><strong>Miksi tärkeä:</strong> Ladattava malli antaa vaihtoehdon pelkälle pilvirajapinnalle, mutta vaihtoehdolla on laite- ja ylläpitokulunsa. Amazonin nopeusluvut koskevat sen omaa laitteistoa. Käytännön vertailussa kannattaa mitata hyväksytyn lopputuloksen kustannus, ei vain tekstin tuottonopeutta.</p>
+<p><a href="https://www.aboutamazon.com/amazon-ergo">Amazonin julkistus</a> · <a href="https://huggingface.co/Amazon-FMR/Ergo">Mallikortti ja lisenssi</a></p></article>
+<article class="article"><span class="tag tag-teknologia">Rajattu ennakkoversio</span><div class="article-meta">AWS · 1.12.2026</div><h2>2. AWS haluaa löytää myös rekisteröimättömät agentit</h2>
+<p>AWS esitteli Continuum for agents -työkalun. AWS:n mukaan se etsii käytössä olevia tekoälyagentteja AWS:stä, Azuresta ja Google Cloudista ja näyttää, mitä palveluita ja tietoja agentit saavat käyttää. Se voi myös merkitä käyttöoikeuksia, jotka näyttävät ylittävän agentin tehtävän tarpeet.</p>
+<p><strong>Miksi tärkeä:</strong> Jos agentti saa esimerkiksi vain luokitella tukipyyntöjä, sillä ei yleensä pitäisi olla oikeutta poistaa niitä. Inventaario auttaa kysymään, kuka agentin omistaa ja miten sen oikeuksia voi kaventaa. Kyseessä on rajattu ennakkoversio, ei näyttö siitä, että työkalu löytää kaikki agentit tai estää niiden virheet.</p>
+<p><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/">AWS:n julkaisutiedote</a></p></article>
+<h2 class="section-label">Telco AI ja infrastruktuuri</h2>
+<article class="article"><span class="tag tag-teknologia">Kenttäpilotti</span><div class="article-meta">Nokia, NVIDIA ja T-Mobile · 1.12.2026</div><h2>3. Stadionin mobiiliverkko ajaa myös tekoälysovelluksia</h2>
+<p>Nokian mukaan Los Angelesin Dignity Health Sports Parkissa sama laskentaympäristö palvelee sekä mobiiliverkkoa että tekoälysovelluksia. Pilotissa kamera-analyysi seuraa pysäköintialueen käyttöä ja kentällä liikkuvat robotit voivat käsitellä havaintoja lähellä käyttäjiä. Nokian mukaan pysäköintipilotti ei käytä kasvojentunnistusta ja data pysyy paikan päällä.</p>
+<p><strong>Miksi tärkeä:</strong> Operaattorin verkko voisi yhteyden tarjoamisen lisäksi käsitellä tietoa lähellä asiakasta. Yksi kenttäpilotti ei vielä osoita, että palvelu on halvempi tai luotettavampi kuin erillinen ratkaisu. Seuraava näyttö olisi kustannus, vasteaika ja mobiiliverkon palvelutaso ruuhkahuipussa.</p>
+<p><a href="https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/">Nokian tiedote</a> · <a href="https://www.fierce-network.com/wireless/nokia-nvidia-bring-ai-ran-t-mobile-la-sports-park">Fierce Networkin uutinen</a></p></article>
+<article class="article"><span class="tag tag-bisnes">Suunnitteluyhteistyö</span><div class="article-meta">Thales Alenia Space ja Cisco · 2.12.2026</div><h2>4. Eurooppalaista laskentaa suunnitellaan kiertoradalle</h2>
+<p>Cisco ja Thales Alenia Space aloittavat yhteistyön kiertoradalla toimivan laskentainfrastruktuurin suunnitteluun. Yksi mahdollinen käyttö on käsitellä satelliitin havaintoja jo avaruudessa ja lähettää Maahan vain tarpeellinen tulos. Tavoite täydelle toimintakyvylle on 2030-luvun alku.</p>
+<p><strong>Miksi tärkeä:</strong> Tämä on suunnitelma, ei avattu datakeskus. Sähkönsaanti, jäähdytys ja säteilysuojaus ovat yhtiöidenkin listaamia avoimia toteutuskysymyksiä. Hanke on kiinnostavin käyttötapauksissa, joissa data syntyy jo valmiiksi avaruudessa.</p>
+<p><a href="https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first">Thales Alenia Spacen tiedote</a></p></article>
+<h2 class="section-label">Tutkimus ja talous</h2>
+<article class="article"><span class="tag tag-tutkimus">Tutkimusmalli</span><div class="article-meta">Google DeepMind · 1.12.2026</div><h2>5. CellGemma auttaa syöpätutkijoita valitsemaan, mitä testata ensin</h2>
+<p>Google DeepMind julkaisi tutkimusmallin, joka ennustaa ihmissolujen vastetta lääkkeisiin. Ajatuksena on seuloa tietokoneella vaihtoehtoja ennen laboratoriokokeita. DeepMindin mukaan mallia voi käyttää yhdellä modernilla työasemagrafiikkasuorittimella.</p>
+<p><strong>Miksi tärkeä:</strong> Jos mallin ennusteet auttavat priorisoimaan kokeita, sama tutkimusbudjetti voi riittää useampien lupaavien vaihtoehtojen tutkimiseen. Mallin kehittäjän testit eivät kuitenkaan osoita, että jokin hoito toimii potilailla. Ennuste tarvitsee kokeellisen varmistuksen.</p>
+<p><a href="https://deepmind.google/models/gemma/cellgemma/">Google DeepMindin tutkimus- ja mallikuvaus</a></p></article>
+<article class="article"><span class="tag tag-bisnes">Viikon tausta</span><div class="article-meta">Bank of England · 26.11.2026</div><h2>6. Tekoälyinvestointien riski ei jää pilviyhtiöille</h2>
+<p>Englannin keskuspankki nosti vakausraportissaan esiin datakeskusten, suurten pilviyhtiöiden ja rahoittajien kasvavat sidokset. Pankki arvioi suurten pilvi- ja teknologiayhtiöiden joukkolainojen liikkeeseenlaskun ylittävän 305 miljardia dollaria vuonna 2026. Luku ei ole tekoälyyn käytetyn rahan määrä.</p>
+<p><strong>Miksi tärkeä:</strong> Jos datakeskushankkeen kysyntä jää odotettua pienemmäksi, vaikutus voi ulottua hankkeen omistajista sen rahoittajiin. Raportti kuvaa riskikanavaa, ei ennusta kriisiä.</p>
+<p><a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">Bank of Englandin vakausraportti</a></p></article>
+<h2 class="section-label">Mitä kannattaa seurata seuraavaksi?</h2>
+<div class="highlight-box"><p>Jos vertailet tekoälyratkaisuja, ota yksi oikea työnkulku ja mittaa kolme asiaa: kuinka moni tulos kelpaa ilman korjausta, paljonko hyväksytty tulos maksaa ja mitä oikeuksia järjestelmä tarvitsee. Se kertoo enemmän käyttöönotosta kuin yksittäinen nopeusluku tai näyttävä kenttädemo.</p></div>
+<footer class="footer"><p><strong>Päivän tärkeimmät AI-uutiset · Erikoiskatsaus</strong><br>Julkiset lähteet · pääpaino 1.–2.12.2026, yksi 26.11. taustalähde. Ei omia tuotetestejä.</p></footer>
+</main></body></html>
