@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T17:08:44.374436+00:00",
+  "updated": "2026-12-10T18:41:37.929986+00:00",
   "status": "ok",
-  "items": 76,
+  "items": 75,
   "sources": [
     {
       "name": "AI tool OR generative AI tool",
       "status": "ok",
-      "eligible": 84
+      "eligible": 65
     },
     {
       "name": "Microsoft | LinkedIn",
@@ -16,37 +16,37 @@
     {
       "name": "TiVI",
       "status": "ok",
-      "eligible": 25
+      "eligible": 34
     },
     {
       "name": "Matthew Berman",
       "status": "ok",
-      "eligible": 10
+      "eligible": 9
     },
     {
       "name": "AI Enterprise use cases",
       "status": "ok",
-      "eligible": 0
+      "eligible": 1
     },
     {
       "name": "Artificial Intelligence",
       "status": "ok",
-      "eligible": 98
+      "eligible": 96
     },
     {
       "name": "AI models",
       "status": "ok",
-      "eligible": 11
+      "eligible": 10
     },
     {
       "name": "Telco AI",
       "status": "ok",
-      "eligible": 23
+      "eligible": 21
     },
     {
       "name": "TELCO News-WEB",
       "status": "ok",
-      "eligible": 32
+      "eligible": 33
     },
     {
       "name": "Matt Wolfe",
@@ -55,11 +55,11 @@
     }
   ],
   "images": {
-    "source": 19,
+    "source": 18,
     "reused": 5,
-    "article": 42,
-    "unavailable": 10,
+    "article": 33,
+    "unavailable": 19,
     "budget": 0,
-    "withImage": 66
+    "withImage": 56
   }
 }
