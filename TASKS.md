@@ -523,3 +523,7 @@ PublicationPASS: revieweddd4fe69/PR15 mergef87c9bbabe8733d375e94151270cdd131333c
 Authority topic35 msg6068; owner main. Preflight: existing gene8tor-AI/ai-uutiskirjeet production Pages, ai_morning_brief_2026-11-20.html, owner gene8tor-AI/Anna, existing billing unchanged. Public article only, no mailbox or secrets. Language revision of existing issue, same URL/date/window/source links. No email, no new source collection or automation edits. Recovery: revert bounded revision. Acceptance: six clear sections, explicit update note, preserved claims and caveats, unchanged source URLs/window, HTML and diff check, focused commit/push, HTTP200 exact content. IN_PROGRESS.
 
 - Prepublication PASS: six sections rewritten and self-reviewed against original; update notice present, source links and complete evidence footer unchanged; balanced HTML parser and diff checks. Same URL, no email.
+
+### TASK-HOT-20261213-0750 — SPEC-3.5
+- Preflight: explicit Hotnews request; owner Anna Korpi / gene8tor-AI; existing repo gene8tor-AI/ai-uutiskirjeet and public Pages /ai-uutiskirjeet/hot_news_2026-12-13_0750.html; billing and access unchanged. Public video description and Finnish editorial summary only. Existing approved Private Email route and Notes & ToDo after public verification.
+- Check: source and content, index diff, HTTPS 200 and exact HTML before email. Rollback: bounded revert; sent email cannot be recalled.
