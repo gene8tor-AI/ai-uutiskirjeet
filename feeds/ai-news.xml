@@ -5,204 +5,554 @@
     <link>https://gene8tor-ai.github.io/ai-uutiskirjeet/feeds/ai-news.xml</link>
     <description>Alkuperäisten julkisten RSS- ja Atom-lähteiden uutiset.</description>
     <language>fi</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:49:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:34:35 GMT</lastBuildDate>
     <atom:link href="https://gene8tor-ai.github.io/ai-uutiskirjeet/feeds/ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>China Is Suddenly Getting Very Nervous About AI - Futurism</title>
-      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTGpXR0QtNU4wbkdVWGpacFlnV25zdHBHSkJRTC1HTGpmUVZLZTJXSmdlWUJZTW0wU1JqN0NrSGtuRGhYdHc2MXNNc3UtQ2pWUi1UbFREcHFtZTVxMDJZclFOZlhNV1E4V3oyUkZaQ0pqTFl4MjRqTW9Edko?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:43:32 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:56aabf265f023a8071b7e927d68a072c8e73f1ae5933bd228a92612a2e488c06</guid>
-      <media:thumbnail url="https://futurism.com/wp-content/uploads/2026/12/china-very-nervous-about-ai.jpg?w=1200" />
-      <description>&lt;img src="https://futurism.com/wp-content/uploads/2026/12/china-very-nervous-about-ai.jpg?w=1200" alt="" /&gt; China Is Suddenly Getting Very Nervous About AI Futurism</description>
-    </item>
-    <item>
-      <title>AI telephone experiment: How messages change as they pass from one agent to the next - Tech Xplore</title>
-      <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE1yZ0hhTU1jUGY3UUxlQ052SFg3bXlNZE9TU3hFVTB0NVhqbUVsdWQ4N3hXQlA3YkdSTlBablBtZ3VfRXZqZXNzM293RDdBMFpOdEZ2NzFVQXdYWEJnODNsdXl3V3FxQURPYWc?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:40:10 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:e97cb465eb9dfdee8e2b11b254a5014f390263e04ecb3ce0161d19c3511343c0</guid>
-      <media:thumbnail url="https://scx2.b-cdn.net/gfx/news/hires/2026/how-messages-can-take.jpg" />
-      <description>&lt;img src="https://scx2.b-cdn.net/gfx/news/hires/2026/how-messages-can-take.jpg" alt="" /&gt; AI telephone experiment: How messages change as they pass from one agent to the next Tech Xplore</description>
-    </item>
-    <item>
-      <title>EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:29:57 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:1a73b3dcaf62fec04a0597bdc7bb04b2ad661fe09c87f10412c13fbabff4d3c6</guid>
-      <description>EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows Reuters</description>
-    </item>
-    <item>
-      <title>The Need for AI Guardrails Brings Some Early Consensus Among World Leaders at the G20 Summit - U.S. News &amp; World Report</title>
-      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWnRGc3JJMkxncjdtM3VmaGlVaTdSTVhnSU9XWnAybm0yVlJnUlFXSUZuVEVtTWxNNVcyT0l5bEZOMkN6X0psUVpBU0RiUlFmaEM0MmMyYlg2a1NjREN2OUtOYm52eGs1OEF2UTY2SWlhUnlHb0piVFFVaWRSRjVkMGQwc0thV3k2bEpKUWZtSUdveFB1aGJ5QTBPeDQyLVpRb20yaDhvQVlNbFJVdUJoU2hVeHVEVXZ5THc1MHQ4SnczQVJ6TUZ1ZHdMRmFLQlNkaFVUZVdtVFRoazdGZHBDUGhsNA?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:25:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:dab7607a462a4744983938d6eda92f62efbc86e25371da1105713100866ca3cf</guid>
-      <description>The Need for AI Guardrails Brings Some Early Consensus Among World Leaders at the G20 Summit U.S. News &amp;amp; World Report</description>
-    </item>
-    <item>
-      <title>Taylor University to Lead Five-Institution Collaboration With $35 Million AI Grant from Lilly Endowment - Taylor University</title>
-      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUnI1Nzl1di1ZZ0ZPNW15NjNCWmk1bVlRWGZVZktEeURDRW1SWXRWYjdQYmlTOTZ6bDE4QVEwWEFQVlpGYXh1TmR3REswZHRXanV6OGQxZFROWlRjcXQwVGhRTFBoSXBrUXdVNzVldkRnT2VicXZBNFhjalNDWHhVSzB4ZXNpeGpFT3ZVc254RjB4V3FVaHVTTzIxaVdpVkJaQlFfR3hEaG9PekE5Y19yUE8xZzg5SWg4ZF9UdTJoTEpKZzZYOFAwODVxM3JtSHVlYXg0dg?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:19:29 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:06ec489d23dd6df34b4eee27f2767c70a8924ecd2a77b607b89e8e9ad77cb67c</guid>
-      <media:thumbnail url="https://www.taylor.edu/_images/admissions/visit-photocarousel-taylorsign.jpg" />
-      <description>&lt;img src="https://www.taylor.edu/_images/admissions/visit-photocarousel-taylorsign.jpg" alt="" /&gt; Taylor University to Lead Five-Institution Collaboration With $35 Million AI Grant from Lilly Endowment Taylor University</description>
-    </item>
-    <item>
-      <title>New York City Artificial Intelligence - chronicleonline.com</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxORlIwSlpfS0ZiRkpkdGVuQmZQcm5vS05VZTVPN3VCOFRjdTN6VElMbWxzRzFDZEpsWm9La1pFQ19DZUFsYlU4cjBwakk2TXp5dXJIUHpDZ254QnFyNHVTTVVYTlpVVzN2V3VqYkNucE5qQjN0dWRJMVhRamVDU0lmYTVqaDJSVlNUTU5kaGRuNTRVRzQ2LWZMNzdvRVhWUS0tV2VTMXVUNnh0MVRsZjJjVEU4bVFoZXhPQ0tuWGlkRTRGUkhkVEpKcUZPaw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:11:59 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:1565ae1249b91e7067f708234efc13161ed0bf76916ebef3d6d7ed5bf54ba9c6</guid>
-      <media:thumbnail url="https://bloximages.newyork1.vip.townnews.com/chronicleonline.com/content/tncms/assets/v3/editorial/b/df/bdf19a0c-323a-5e13-82ff-d945d4e55194/6b2040e40bcf5.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize" />
-      <description>&lt;img src="https://bloximages.newyork1.vip.townnews.com/chronicleonline.com/content/tncms/assets/v3/editorial/b/df/bdf19a0c-323a-5e13-82ff-d945d4e55194/6b2040e40bcf5.image.jpg?crop=1763%2C926%2C0%2C124&amp;amp;resize=1200%2C630&amp;amp;order=crop%2Cresize" alt="" /&gt; New York City Artificial Intelligence chronicleonline.com</description>
-    </item>
-    <item>
-      <title>APTOPIX New York City Artificial Intelligence - Rutland Herald</title>
-      <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2NLQ21qV01DdUNQeURXR3BaQS1BeUlWSjA1Y2pSVEN5MHNQOFZQTTR2RFZMNUF5OHFlbWk2NExxU0l6QVU0SnhFOEVMajhxdWRtR21xZlA0dkw4eFNVWlpick0xMFV5ejdSbHVUeU1YNm44UmxjSVRyNkVZRjN6WVdmOEpSamI5dHgzMHY3MXlndVEybGdWZUJxcUloOXBtTFFnNlhkZGdHMUVMaE11TlpHbTExejBfSm1YUVEwQl8xM2VydThWWEtWVk8tcFlq?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:09:57 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:b7f667fa8bcd31bcc6e4442db5015a14a7eca4ee3462a1c5abb248cd3713c2f1</guid>
-      <media:thumbnail url="https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/assets/v3/editorial/f/6d/f6df7a7c-2a11-5350-ac41-201afadda025/6b2037c591055.image.jpg?crop=1763%2C926%2C0%2C124&amp;resize=1200%2C630&amp;order=crop%2Cresize" />
-      <description>&lt;img src="https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/assets/v3/editorial/f/6d/f6df7a7c-2a11-5350-ac41-201afadda025/6b2037c591055.image.jpg?crop=1763%2C926%2C0%2C124&amp;amp;resize=1200%2C630&amp;amp;order=crop%2Cresize" alt="" /&gt; APTOPIX New York City Artificial Intelligence Rutland Herald</description>
-    </item>
-    <item>
-      <title>UC San Diego Health leads effort to ensure AI provides safe heart failure treatments - News-Medical</title>
-      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxPNG5OQm5uMDB1QVJqSV9EVjh5TW1xbTJYNzVQbXpZelJ4cmtCNVdoRmZwZGVZNVV2WENLdDVLblFlQ2h3ZjJ4X1ZaME02X2Jra0FjOFFyTVVOLWd4aDJCbmhrNUhDVW0ydEVUQzNfSmQxUWRhMzQyUk02UkQwNmFqaFFkOXlLT1R0VGZSU2Y1d24wM3lBVzRIQVFjc0ZfdHFSRGZWaF9OYUxudzlxNGtQb0RFM2hHcXVrSEltU2ZZOGQxVEFGSUFScXA1SF8?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:07:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:88755926cdb71776fee49c6840f404b1f9784e19aa97cd1b783abbb096aa8346</guid>
-      <media:thumbnail url="https://www.news-medical.net/image-handler/picture/2017/1/Anatomy_of_Human_Heart.-Liya_Graphics_5ac9d64765b747899bc4a9ef77468432-620x480.jpg" />
-      <description>&lt;img src="https://www.news-medical.net/image-handler/picture/2017/1/Anatomy_of_Human_Heart.-Liya_Graphics_5ac9d64765b747899bc4a9ef77468432-620x480.jpg" alt="" /&gt; UC San Diego Health leads effort to ensure AI provides safe heart failure treatments News-Medical</description>
-    </item>
-    <item>
-      <title>Internet Pioneer Albert E. White Demystifies Artificial Intelligence - Detroit Free Press</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFhyU2tQX1pNZnJ2a1M1eVAweHpob19STXZvM0ZWOXRMVlZMb2pkZDUtVjdDeUNTaklMaDg2OE9SNmNDaUZ2WkxCMkZsM0dsdzE0b2hGX0V2Uk5JVk9XZGNxTDMzQS03aDh6aWJRdmtkR1FramhsMmNZUDRHVmFxSHJVTjk1NmVEZXloYXM5b0FDazd2SWV1YUNYWVRCY01GZklWeUllWDFSTTRrMmtVR1RDU2xDbVJK?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:05:21 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:fa05b3c7237d290a92b3790cbb26217b39f6bb9f03189f83d2ee630ecaa4cd1b</guid>
-      <description>Internet Pioneer Albert E. White Demystifies Artificial Intelligence Detroit Free Press</description>
-    </item>
-    <item>
-      <title>Iberdrola Launches Energy AI Marketplace to Bring Artificial Intelligence to the Power Sector at Scale - Detroit Free Press</title>
-      <link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV18wWC02RmtTbGplVTVTaUxuNy1MazRETHRROXh5cFFpUWpLOGluY3FFUXhsZlgzNUNTNC1VckVKQzBRMFpwZEY0MzlEaUphbTBuci1raGdtU1VMOEt4bTdUb1ZUVUVwRkp5akZ6QTZpMWY0YVE4emh0WU5GeHVpUzdncjlNUGJ1TlhlVjI1OURJMDl4R1VlSFF2TzhNWEd4dU5kQjBaSHFFZFM5aDVPWngwcExtbWo4amo0MkdMbU02eVBFNllWcnMxdlp1RFdPeVZEbG42U1ZRdUd1b1U3U1V1VER3dnc?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:03:58 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
-      <guid isPermaLink="false">urn:sha256:e8d51b5ea2b7318c4905926f3bf63f312514c292becd50e1936148bbc29087dc</guid>
-      <description>Iberdrola Launches Energy AI Marketplace to Bring Artificial Intelligence to the Power Sector at Scale Detroit Free Press</description>
-    </item>
-    <item>
-      <title>What if using a computer were as easy as talking? - Axios</title>
-      <link>https://news.google.com/rss/articles/CBMickFVX3lxTE5hNGI4Tk9hdWlJd3RuQ2hRZXpIYk9jU0J2NkZZbmY0UklSTW1BLUZ6Q09nXzV2djd5MFhiUkd0NFpjSzlLbG9MWVJOd1Q4TFFzbl9KYmtaaHRHUkl6MWlKbUlLLWc4cjZRZzlZd0dhd0NWZw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 19:01:55 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:9934eaf228673c31037c86722942cb623ca81f27f63836448de3f0e188022737</guid>
-      <description>What if using a computer were as easy as talking? Axios</description>
-    </item>
-    <item>
-      <title>Chipotle deploys AI forecast tool, creates AI exec role - Restaurant Dive</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVc1YTZIZUxBTE5xRWxfWm15eFJ3VVFUU1NaNVJ1TlZzMkZCc2dSWmdzaXJscGNBYWwyREdBUE12YVFiWlF3b3N6aTlPalM4OE5OSEZDWDM3ckJJRHRCU19YSkg2QWYzRXlCYVU3TzlmclIwY0RaMHgwZkUxdDZCYUdBYXRYQ2ExLWRR?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:53:38 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:e0ab3e109224d49ae53cd4fc5ab78fed0d754dcc68258a0eb1a3c06f320ea5e5</guid>
-      <description>Chipotle deploys AI forecast tool, creates AI exec role Restaurant Dive</description>
-    </item>
-    <item>
-      <title>Chipotle to Rollout AI-Powered Food Prep Tool in December - Orange County Business Journal</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnU5MXcyMFg0TW1oeXdQRkgxV0tRR2hEQ2Y4MFlUTVU5S0FodTNQTzE0VVVzczUzQTlCLXVEbG9hQ0dhOTVfUGNQSVlySXZOMFZSZ3BZTWxWWC1PREZJU0hRNkJZT3U4clFERjRjV1FOMlpaOEVFcVZZeGRSSnIxUmlGWXFuN1F1QThmNWFzTW1yX04wTDE2em55Rzc?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:53:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:9dd010202aeaab47477c93892d0c74a316593f00c4bbe4dc620c00963cfbae37</guid>
-      <media:thumbnail url="https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2026/12/A022C002_2411204N-_Lissette_B-1-1-scaled.jpg" />
-      <description>&lt;img src="https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2026/12/A022C002_2411204N-_Lissette_B-1-1-scaled.jpg" alt="" /&gt; Chipotle to Rollout AI-Powered Food Prep Tool in December Orange County Business Journal</description>
-    </item>
-    <item>
-      <title>Gallatin County 911 deploys AI tool to automate non-emergency calls - NBC Montana</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVY2UWtyQ29aRlhiWFhBNGFBSDRsTHdBdzJzTEcxRnQ0anVuSmJfdEswTGcxUDZPSmM0NjJfRkt5Yjl5Q2dWYjk5cFVqNWxmWjROZ0pzOFhraG1sVjBsSHlvYTZZZ3h6bVp5dVc1cEN2eGxocHZadGJkekt1eXRtM3hSdU14anFmeURZdWs0eGNVUXBpbVdTcGx0Qnc0blMzYVFR?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:26:46 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:ad06440bf181c8393e3333d88ff1e49f48c296dc145aed7c49cab500027e2f49</guid>
-      <media:thumbnail url="https://nbcmontana.com/resources/media2/16x9/1920/1320/center/90/ff8ae1ab-a2b6-4661-b89d-109f0e125f28-Still0423_00000.jpg" />
-      <description>&lt;img src="https://nbcmontana.com/resources/media2/16x9/1920/1320/center/90/ff8ae1ab-a2b6-4661-b89d-109f0e125f28-Still0423_00000.jpg" alt="" /&gt; Gallatin County 911 deploys AI tool to automate non-emergency calls NBC Montana</description>
-    </item>
-    <item>
-      <title>DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls - MarkTechPost</title>
-      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDlQQ0RPUU5WSjNNLXRzWHZnbTRUN2dIY1dQM1p4VWpSYzVHd3BQTHlvWVFOUWNpSlQ5T1ZRNnBMZWVWWHRJWmtEbmlYenZiMVp5NThmWkZFY3U3MDNvcmsxSTVLUi12TkpYVGEyTEJuclppd3FlMWM3dTNSOWRGQThxR2LSAYQBQVVfeXFMTVQ5UENET1FOVkozTS10c1h2Z200VDdnSGNXUDNaeFVqUmM1R3dwUEx5b1lRTlFjaUpUOU9WUTZwTGVlVlh0SVprRG5pWHp2YjFaeTU4ZlpGRWN1NzAzb3JrMUk1S1Itdk5KWFRhMkxCbnJaaXdxZTFjN3UzUjlkRkE4cUdi?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:23:33 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:5cd4bd1a994c3aa35e24650dfac710621e275dc325ee683172d4d22a93796978</guid>
-      <media:thumbnail url="https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-2-scaled.png" />
-      <description>&lt;img src="https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-2-scaled.png" alt="" /&gt; DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls MarkTechPost</description>
-    </item>
-    <item>
-      <title>Open-Source Tool Lets Nvidia and AMD GPUs Pool VRAM, Lifting AI Training 20% - BigGo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9jd1hXOENSMXBScTVtTWFwSFUtaW5nWWlGUGhXNjFOQXRVTDBJUllaSzQzdnlEblZMMWVYS3hSMlFpX1g5dUc3MXFCQ2pVQXdtNm9MSHo5aERIT1pGRU9wYmdUMS00Mk41QjRuUzEyVHJxdTl0dVE?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:17:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:b6031976d66f492487bf834fc4903c3dcfebcd8e6d95405988c03cd6daed7b70</guid>
-      <description>Open-Source Tool Lets Nvidia and AMD GPUs Pool VRAM, Lifting AI Training 20% BigGo Finance</description>
-    </item>
-    <item>
-      <title>Chipotle Rolls Out AI Kitchen Tool Nationwide, Appoints First AI Chief - BigGo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWQyX2d0a2E5MDE2emF1QUJnakpEYlhEcjdzQ3k3TUZYcXZiR0NMQjJrZlJPY0xoRDBsUERwU2FicGFsdlpYNWFnM3lrdkx2aTNKRG16SkItTDZsS25YRnRxY205UFdzUkdkUm8wdHN6UUdYUnc?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:05:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:2897732431235bace4a8639426128646dbd33f37d5b681d7761095b725d79992</guid>
-      <description>Chipotle Rolls Out AI Kitchen Tool Nationwide, Appoints First AI Chief BigGo Finance</description>
-    </item>
-    <item>
-      <title>Indian, Canadian Students Recognized for AI Diabetes Tool - IndiaWest</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjh2bGcwU1oxcmtWZFpfRVpHTENILWhnSWRKRlJWWU13bmg2YlJtNHFQTWhROFFxdTMtcS12bVBYTi1tSkk0YmVsR0ZGRmNXQWEteUY3YWkyUzRTVXF1OUl4TlJPZUtSTXI4czU5YzdKOUlDWTNLVUhCT2xQZXFGb1NyaVcyMWpaQWg2Zw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 18:01:29 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:e030e6aa26695ebd81bd221be111289e520a0fffbbbc822aa5068760eb9efc8a</guid>
-      <media:thumbnail url="https://indiawest.com/wp-content/uploads/2026/12/Canadian-Student.jpg" />
-      <description>&lt;img src="https://indiawest.com/wp-content/uploads/2026/12/Canadian-Student.jpg" alt="" /&gt; Indian, Canadian Students Recognized for AI Diabetes Tool IndiaWest</description>
-    </item>
-    <item>
-      <title>Lisbon's ExpertGrain raises €450,000 to scale AI grain-market tool - Dealroom</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0RWa0xmdzE4anQ1WVJtU25vc090bjFyeTVXYkZ5ZzNpRl9SX0hlY0s3VHFUS09zYVJubC1DaXp2QjhQeEdjRUNrYWFkQWwyeU5UVDZ0bkNCLUZtMDh3LVlDUG16TW9wNG5RU3BVM3VBaE14OHlxOThPM0hCWG1jM1RJXy16WVNDTEFheEFQSE4xWEZEeUdFSUM3WENmdVpE?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 17:40:59 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:88e34c0744314330f4ef50a5627e9cd6cee2271be5eaf31ef72ebe8457c0f110</guid>
-      <description>Lisbon&amp;#x27;s ExpertGrain raises €450,000 to scale AI grain-market tool Dealroom</description>
-    </item>
-    <item>
-      <title>“AI is the biggest forklift we ever had” - Sebastian Barros Newsletter</title>
-      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTW1Yc3MwbmtJSG05OEZLdnQtMVlZY1FMbzItVm5VY0FmWjdlbWxFNEduY3J2VGVqX3FaamlKUmVJTlNjNFNiQThheU9TQmd1ci02aEZxNDlURTNDUVE1bHp5YVhIUjNHalR4YlJTalJfLWdNNHhNSWhlOFEwQQ?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 17:31:39 GMT</pubDate>
+      <title>SoftBank Unveils 'AI INNOVENDOR' Brand to Drive Global Telecom AI Infrastructure - FF News</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxQSU1uTndqU0lOWEpJbjJValZjTHFmUjZ5WE8zQ3FfZUJ5Z24xdXNqLTB3YTFENmk0VmFfMnVuZmlHVnpXWDZFUW5pc29GbmhzemEySWRQbUVjNF9EM0VyYldrZ1pmYXdYcmlMcTR4aXlTMWlBWk12VDQzdDBtaF9TZkg2QW4?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:31:09 GMT</pubDate>
       <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:b5a6888ee81cddb7b07249bc9cdb2d8e4e67ae211eeefb0a882ba3cf262674d6</guid>
-      <description>“AI is the biggest forklift we ever had” Sebastian Barros Newsletter</description>
+      <guid isPermaLink="false">urn:sha256:0d3686e91be800b6da410717ebb8b18979177589c75e08b35e3b759162ade6d9</guid>
+      <description>SoftBank Unveils &amp;#x27;AI INNOVENDOR&amp;#x27; Brand to Drive Global Telecom AI Infrastructure FF News</description>
     </item>
     <item>
-      <title>EFF Launches Tool to Help People Take Control of AI - Electronic Frontier Foundation</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmRnVWVoT3Q2bGxUSkNsWG1fRFZSWlNPM1FGYVBram5QTDFvZldHWjRYWjZrcTQzNUtZSTdkT1d3Q0hNQVJuWENhWFhjSTB0MGNFQUZ4QTY5S1huSkxxeXRiOUpOMHF4cWV2bk11MElLTDZ2a2ZOdXd2V1NTME5uQXJYcjJjUkk?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 17:00:31 GMT</pubDate>
+      <title>Boston Schools will filter out Google's AI summaries on student accounts - WBUR</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPdG9Camd5QU9ZUV9SM2s2TFlJZFRjMGV6MkxiSGZrVWFMaFpnVlZQWFU3LUlVajhUVHJIdGV6ZjFWU1BvMTNPSzVwbEQ5MFZtek1WbHRoLVF6N3lfdXF5dlpINGt4SXBtRld1WFBFVlRiSnhCWU0wT1U5c1F6aEg1VTVsQUFpMHRBb2U4VHNB?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:29:44 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:e8a802398c2dfbf2da91a8ad89bfc0d14da103ce9fa53a9be1998793a3e38ab7</guid>
+      <media:thumbnail url="https://media.wbur.org/wp/2026/12/GettyImages-2293903914-2048x1365.jpg" />
+      <description>&lt;img src="https://media.wbur.org/wp/2026/12/GettyImages-2293903914-2048x1365.jpg" alt="" /&gt; Boston Schools will filter out Google&amp;#x27;s AI summaries on student accounts WBUR</description>
+    </item>
+    <item>
+      <title>Georgia Senate panel hears AI warnings on film jobs, student privacy - FOX 5 Atlanta</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOT01qUGV0ekVaelJoWGEtUkVMWG9ydzAyekUwUFRvbGN0UnBxTVZyMTNpY3JoNWZsX0tVWk41blNvR1psdVhYNXhTMXNfUGh2V0kxNUxtMmJsNFpGTmJROGg5VXZRWGg3eGpzcGFyOXRPRzN5Z2dtY19DVGUwSU9jODdMalQwdzdOYjcwWnZiN21abm1RRC1ZVFpuTkdoQdIBowFBVV95cUxNWHVPRVIwQTFyVExjeTFfQ2pRd0JpSmpqYklhSHBxOXFaalBGODdVejBSMGFEOWNNbnQ3UV9BeTVTbkpRUVhUb2lNSFJwblE2bHMwZDdYNTBNM2JaaEI5TG1ZNlg3czRZaHJwSlQtREFmSmZxUDAxSTlmaUtqRkhsX3daeV9aTS1BUW5IaURNNEpCbElmOWVtUTN2Q1NHdDI4dW1z?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:23:52 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:63396fa2549809f802d957feb8381fdb01b6f11a215747f2629dd31f11e14672</guid>
+      <media:thumbnail url="https://images.foxtv.com/static.fox5atlanta.com/www.fox5atlanta.com/content/uploads/2026/12/1200/630/artificial-intellegence-security-laws.jpg?ve=1&amp;tl=1" />
+      <description>&lt;img src="https://images.foxtv.com/static.fox5atlanta.com/www.fox5atlanta.com/content/uploads/2026/12/1200/630/artificial-intellegence-security-laws.jpg?ve=1&amp;amp;tl=1" alt="" /&gt; Georgia Senate panel hears AI warnings on film jobs, student privacy FOX 5 Atlanta</description>
+    </item>
+    <item>
+      <title>Douglasville forum weighs artificial intelligence rules - FOX 5 Atlanta</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZVmN2cXAxYk9OcUZQbTh6ZFNrQU9rRnpzLUNGd0ZUT3BLdTg5X2gyTHRYdTM5WEk4TldDaEdvbWNOOUZVT2lSeDdEOUYyZndrbS1wdGRWS3ZNQTJpOTVVdnp1eUTSAWpBVV95cUxORWJhTTh1NGRqTklfTUFCbHRMS0taV1k4WGNoZzlSR09PYmhka2RIalNvTnFPNDVvUmM2MmtubHUwdWx5ZDJjMUJKdkF5Q293YjFBLXZFYVFHWTRYLU81SDFfZlk2VXFidnB3?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:20:12 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:fc0bb1a9ae6e28ba760eb579b638428ab2222cdb227695e8b5675b7cd4f7d4d0</guid>
+      <media:thumbnail url="https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/e9vdh91tox8t1dxy/1200/630/x54td2cti67kalgg.jpg?ve=1&amp;tl=1" />
+      <description>&lt;img src="https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/e9vdh91tox8t1dxy/1200/630/x54td2cti67kalgg.jpg?ve=1&amp;amp;tl=1" alt="" /&gt; Douglasville forum weighs artificial intelligence rules FOX 5 Atlanta</description>
+    </item>
+    <item>
+      <title>AI: Artificial Intelligence (4K UHD Steelbook Review) - Why So Blu?</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBfQ3R1M19mS09uSlFzUjZ6dm00ZlhtUnRVZFNVUjdFYTctcHlZZDdEclVCWWltVFdTMWs2TFZyb2Z5WGpRX25zcTAzeUhsLWhEcHRPWVphbklZY1FJUm9iaWJvbjExUmw3aEhsRzV6WHJsWlhBVnZTMmlwNzQ?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:15:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:96fb625687a6e76531e66aa3ce5eee95bb2e8250aa402df337195cc9712f3df3</guid>
+      <media:thumbnail url="https://whysoblu.com/wp-content/uploads/2026/12/71TOBPMl1RL._SL1500_.jpg" />
+      <description>&lt;img src="https://whysoblu.com/wp-content/uploads/2026/12/71TOBPMl1RL._SL1500_.jpg" alt="" /&gt; AI: Artificial Intelligence (4K UHD Steelbook Review) Why So Blu?</description>
+    </item>
+    <item>
+      <title>Your employees are already using AI to pick their benefits. Are you ready? - Human Resources Director</title>
+      <link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFfLU1RZVUzM2pRT0ZxODYzQ3d4NHYxWmFUWndPVENkWW1wTUxtdmZrNFgtQXhiN25mc3E1OFNpRGhaZ3diOFFEVzhXa1Z3aFo2NGU1Skw2dVhPX0QxT1lyRkRhU1pQeHVlVUc2UWstVlhlNnFXY3o5dEdGakJrT2dfU0oySU4xX3hvVW5jV2ZKR203dGJiaHl4VENNVV9teVRveGZiTHJ0MGNLM1MtZGpyQlBVaDY5eDRyMk1pR0R6SnlRZFV4dQ?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:11:25 GMT</pubDate>
       <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
-      <guid isPermaLink="false">urn:sha256:01be010672e2a708b076cab911dff2bde1538fc3716202a0ccde678c4b2860df</guid>
-      <media:thumbnail url="https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png" />
-      <description>&lt;img src="https://www.eff.org/files/banner_library/just-the-lynx-banner-2.png" alt="" /&gt; EFF Launches Tool to Help People Take Control of AI Electronic Frontier Foundation</description>
+      <guid isPermaLink="false">urn:sha256:efc5f7b832a415ac95b5b3cd6d865a3206d27839347f829574c03be384e057b6</guid>
+      <media:thumbnail url="https://cdn-res.keymedia.com/cms/images/us/035/0311_639329729426424931.png" />
+      <description>&lt;img src="https://cdn-res.keymedia.com/cms/images/us/035/0311_639329729426424931.png" alt="" /&gt; Your employees are already using AI to pick their benefits. Are you ready? Human Resources Director</description>
     </item>
     <item>
-      <title>How Orange &amp; SUEZ Recycle Copper as France Switches to Fibre - Telco Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWNkX1FaeDlwWGd2TzRUc1FyYXZTdWxJU2RmTng0THVOM2ljTExjVFB0c0twOUhoUnJxMVNKenN6aThhNG9UMU9PX1IxZGM0TUx1eTF0YjJpZ1NybGZVTDNjTUd0MjcyNTI3MXhOTXI4TU9FNzR3VWRYNkx2VmprT1ZkWmVURFRaSmRJMTllOA?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 15:41:22 GMT</pubDate>
+      <title>Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact - The Guardian</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:04:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:64fb20e699e3e99285598ee9f86848177c488038737990202c6df6db99bcf21c</guid>
+      <media:thumbnail url="https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=ccfb7cd215ee03b15fe0e39bd5ee7301" />
+      <description>&lt;img src="https://i.guim.co.uk/img/media/e634a4fde122b588ce8220293eb972d695d89663/556_0_6337_5071/master/6337.jpg?width=1200&amp;amp;height=630&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=crop&amp;amp;precrop=40:21,offset-x50,offset-y0&amp;amp;overlay-align=bottom%2Cleft&amp;amp;overlay-width=100p&amp;amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;amp;enable=upscale&amp;amp;s=ccfb7cd215ee03b15fe0e39bd5ee7301" alt="" /&gt; Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact The Guardian</description>
+    </item>
+    <item>
+      <title>Artificial intelligence shifts college computer science options - VTDigger</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:00:27 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:d628ace33e102881c6ad8f2f0a6728e5243f9527cea01c309c39b73315ebc5a6</guid>
+      <media:thumbnail url="https://vtdigger.org/wp-content/uploads/2023/04/Typing-Laptop-Computer-scaled.jpeg" />
+      <description>&lt;img src="https://vtdigger.org/wp-content/uploads/2023/04/Typing-Laptop-Computer-scaled.jpeg" alt="" /&gt; Artificial intelligence shifts college computer science options VTDigger</description>
+    </item>
+    <item>
+      <title>AI-powered tool integrates Chinese–English dyslexia screening with personalized learning support - Phys.org</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1wZmg0RnFCQWhlZjVGak5PZEwyaG5ZMzBkRDV2WlFvYWF6Q0p5TjAyUXV5SHRVQmwyY29CQllnTjBDcGdGMkNkT0ttUDNFUGNnU3JIdW5ac2tWVXVuaEktN25xbEJwVXBYLUQtbG12N2dsUVNCUUI5bGxId2dYd0E?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 23:00:04 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:0452a0056ecda70680ed8ea1a5f1aff7fe215df713528a31385b4ba27a100d36</guid>
+      <media:thumbnail url="https://scx2.b-cdn.net/gfx/news/hires/2026/ai-powered-tool-integr.jpg" />
+      <description>&lt;img src="https://scx2.b-cdn.net/gfx/news/hires/2026/ai-powered-tool-integr.jpg" alt="" /&gt; AI-powered tool integrates Chinese–English dyslexia screening with personalized learning support Phys.org</description>
+    </item>
+    <item>
+      <title>The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace - Snell &amp; Wilmer</title>
+      <link>https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:59:57 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:c32f15bf98fbe8a6910f169f7af1901b9056b2e01ab209b55b517034f75458f9</guid>
+      <media:thumbnail url="https://www.swlaw.com/wp-content/uploads/2024/08/sw-placeholder-1200x677-2-e1723647319278.png" />
+      <description>&lt;img src="https://www.swlaw.com/wp-content/uploads/2024/08/sw-placeholder-1200x677-2-e1723647319278.png" alt="" /&gt; The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace Snell &amp;amp; Wilmer</description>
+    </item>
+    <item>
+      <title>Democrats Fight Internal War Over Regulating Artificial Intelligence - NOTUS</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxOOElvbjhjMXNuR2c0LVJPeWRpcW9Rc2cxQjZxbmVGd3AwVno2TWI1TmVoa0dta2JHOTlkNW1rVmJOck9NcWpNV1dQaHAyT292cVFGWWNJQ2RnR3dpaXRTcmhjbzBBU19JOUlPSDhxTkFISXdTVElkWUZuVzExd3VzakhHVGhPUTIxaF9UVFpQU1RQZm5jeDZSTjlCVGZ5MWNIZHBUS1JrbDlpbGF3?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:58:49 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:71af452299e523bcd1fc2bd752d88c5f25ea87df84cc4d2a8665dd91cfbaf120</guid>
+      <media:thumbnail url="https://static.washingtonsun.com/dims4/default/03c41ac/2147483647/strip/true/crop/5000x2813+0+260/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd6%2Fbd%2F672b302340e9bc7cc80cd97ff902%2Fap26309672775511.jpg" />
+      <description>&lt;img src="https://static.washingtonsun.com/dims4/default/03c41ac/2147483647/strip/true/crop/5000x2813+0+260/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd6%2Fbd%2F672b302340e9bc7cc80cd97ff902%2Fap26309672775511.jpg" alt="" /&gt; Democrats Fight Internal War Over Regulating Artificial Intelligence NOTUS</description>
+    </item>
+    <item>
+      <title>Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation - Reuters</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:56:42 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:047fe75b992aecda884b2c05195f04ce962cd237f652212d44dfae4b973f0799</guid>
+      <description>Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation Reuters</description>
+    </item>
+    <item>
+      <title>State lawmakers look at ways artificial intelligence is impacting entertainment industry - 11Alive.com</title>
+      <link>https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaWZqU2tMM1Y4NjJTUno0eGk4RXA0NThDbHlkLVY5T09ZbVJrb3lMX1dNOHFDTGUta1BYWmpWckJPandTTEtyYkpPVjZWQXRFV1FLZHptaTFwUmdWV3RXZXJmSTZoMzNNcWszWGQ2OHBjMDgteEFFcERHTzVkblF4cllxUkp4UnFMUU54dFFrUFFBcThDWlExSk54RjlxQmpyUXdwNjdDc1RsUElfX25fNWFnYnZ1RlZYcFZkcURVUGdQWHIzYnlRQUpRT19UUGZJQVg3U291SlR2TVUzT0pMMm9OY1puQ3M5Y3cwSWdBRlB6dw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:46:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Artificial%20Intelligence&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Artificial Intelligence</source>
+      <guid isPermaLink="false">urn:sha256:3497b4c7e386e1021fa3ed1465ea8c7b12f709e67b719dbea9b72494ae807c21</guid>
+      <description>State lawmakers look at ways artificial intelligence is impacting entertainment industry 11Alive.com</description>
+    </item>
+    <item>
+      <title>What Student-Teachers Are Learning About Using AI in the Classroom - Education Week</title>
+      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDVQemhydUNJZFZFSzJpNHVuQ2xNSThjT0dtQmRrb0tQRzNoUUU5bUZFVVZQUDZWSlhkWlJhMkc5Qnp4NkYzbFpsWjhWOXd5UExqWUNiY0wyYjVHY0RwZk04cWxfVklZU2J3aVoydS1hbDBBdGFCNURFeXRtWFFLQm9XdTZyNEw3clZ2T3REWlFYc1NoY2FSZEEzZTFMSlV6ZUpzR3J2eWlYQ1ll?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:29:25 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:21891368200c2661d2f53b7dc8edd64e9e594469826b6144cb1cf31f548f8699</guid>
+      <media:thumbnail url="https://epe.brightspotcdn.com/dims4/default/d69efb4/2147483647/strip/true/crop/1140x724+0+0/resize/992x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F00%2F23%2F60c662a74a909d4a12d1accc17cf%2F20260917-amx-us-news-florida-sets-new-rules-for-1-mi.jpg" />
+      <description>&lt;img src="https://epe.brightspotcdn.com/dims4/default/d69efb4/2147483647/strip/true/crop/1140x724+0+0/resize/992x630!/quality/90/?url=https%3A%2F%2Fepe-brightspot.s3.us-east-1.amazonaws.com%2F00%2F23%2F60c662a74a909d4a12d1accc17cf%2F20260917-amx-us-news-florida-sets-new-rules-for-1-mi.jpg" alt="" /&gt; What Student-Teachers Are Learning About Using AI in the Classroom Education Week</description>
+    </item>
+    <item>
+      <title>AI Compliance on January 1, 2027: What Startups and Growing Companies Should Review Now - JD Supra</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxQdF9QRURFV0RsbXRWWk9qUG1kZjN3TlNnbERWajQ3U1JycUM4QmpveFZ1b0R3V3ZVWVdrU20xM3ljTkFKV1pFVXVOaUlPWHpaaEw4a1lCVU9TYWdpNWpNaG1IeFBDMzRBWFV5bUk2S1F3UGRENndlMTVLZ1NCemU3YkpSeWowdw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:18:08 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:1c4a9027e446e85e73b004eaa68d0b644a5d29a95ac71285d0b868e288d04eec</guid>
+      <description>AI Compliance on January 1, 2027: What Startups and Growing Companies Should Review Now JD Supra</description>
+    </item>
+    <item>
+      <title>CPS blocks students from using AI features in Google search, but workaround may be temporary - WBEZ Chicago</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxONHluVDhLRGdrdXhGa1NpcF9YYkp6OGkxbjYza0hleWFEVXAyMy15N2M5aktXNGpwRFotdHFXUWZpRkxia1dqZjNuc2RPa2Qyem1ub0QtdnV5dGRkU2dpcUxFekNGeDE4UkItc2tVOUctazVUb2hPSEw4WEhjS3owb0JuTWxhNmZCUnVUTWlqd0o4S2E3RldUcEMycl82anhNekhOR2t1OTZEYWRTeHB1bnRocFpFZXFqRFhpUGxlUFpuYktnNzhqZk1pbi01dw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:3147fb32bf2946308908368793b592ecabccb0bce1c9428c17fd48c6a2b5e067</guid>
+      <media:thumbnail url="https://cst.brightspotcdn.com/dims4/default/990fc3d/2147483647/strip/true/crop/3000x1713+0+0/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fae%2F33%2F590c1fdf4b7eb0167215f0c8b2c3%2Faiexplainer-261112-5.jpg" />
+      <description>&lt;img src="https://cst.brightspotcdn.com/dims4/default/990fc3d/2147483647/strip/true/crop/3000x1713+0+0/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fae%2F33%2F590c1fdf4b7eb0167215f0c8b2c3%2Faiexplainer-261112-5.jpg" alt="" /&gt; CPS blocks students from using AI features in Google search, but workaround may be temporary WBEZ Chicago</description>
+    </item>
+    <item>
+      <title>Niantic Spatial’s new real-time 3-D mapping AI tool is the final evolution of earlier data training - Massively Overpowered</title>
+      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjhkQnlndjNPNjU1c00zV2lTbm5ydVk0clM1Z2NkWlhBR2FTWDVXcDRGOF9pRTNneXBzNnlxM2gxRHY4WnNQYk1mRXg3aVc4RHhMS0lkUF9EN3pPSnRBLTN2b2VSbnFOUk9jNG8yUlZjTmFIRDg2RVBCemZCcVdENXF3WkNTTkp1Tjk1OVJFSExTWl8tV2dDT253N1pvUDJJc2dSTFNRQ3U2eGxqYlNtVXE2aGFmOGpoSk11aEdURmJMZkVSU0pCZW9jRGhDRE0?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 21:00:09 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:27af353233c796dc337b6019ea837551777cfb864a634b29703b5311156d793b</guid>
+      <media:thumbnail url="https://massivelyop.com/wp-content/uploads/2026/12/vega-fuzzy-neural-map.jpg" />
+      <description>&lt;img src="https://massivelyop.com/wp-content/uploads/2026/12/vega-fuzzy-neural-map.jpg" alt="" /&gt; Niantic Spatial’s new real-time 3-D mapping AI tool is the final evolution of earlier data training Massively Overpowered</description>
+    </item>
+    <item>
+      <title>Korea’s Everyone’s AI relies on partnerships as costs limit computer use - Chosunbiz</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1oOXhENzhiOG51WEZCOHd6cU9RLXdhcEN2bHhvZFR1dFlVdVJWZkh5bFRfUnBZcnVkZ1BkcXF5VlVYSHp5NWw2Qlc1d0dsblplY1RMX0JfSi1jWWdfOW00azFEWlVPZWs2NFVUZWdEeTVoWHZRY25EamdR0gGOAUFVX3lxTFBSM3lKQlRkUlZWbFUzV2psWVhjTEJrMU9tSWVnVkEtZzZoeGZyclZxU1pHZ2RrdlRFV3Nab0lCdkxQU28tdzNTdnExRmJIcy1xZ3JKMEZaZHRvR1ZFb1ljOTBuTTQ1TU1HYUVMeGdIajUzaW5QaXN3cmdibXFMT3AyRTdjX3daMnpGQXpsU0E?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:38637d2dfb68cc8e7f230596f73b2fc061d6644f4bfcfc7bc257ea3e2755a59d</guid>
+      <media:thumbnail url="https://biz.chosun.com/resizer/v2/O6EKZQNOGREUDEWKEXTT3MIE6U.jpg?auth=e2c5d02bfe90505a0ad4772c4e7fd3aca82d628d2e5a8bdfbb66933f9c2016c1&amp;width=1200&amp;height=630&amp;smart=true" />
+      <description>&lt;img src="https://biz.chosun.com/resizer/v2/O6EKZQNOGREUDEWKEXTT3MIE6U.jpg?auth=e2c5d02bfe90505a0ad4772c4e7fd3aca82d628d2e5a8bdfbb66933f9c2016c1&amp;amp;width=1200&amp;amp;height=630&amp;amp;smart=true" alt="" /&gt; Korea’s Everyone’s AI relies on partnerships as costs limit computer use Chosunbiz</description>
+    </item>
+    <item>
+      <title>Whatsappin erinomainen uudistus menossa maksumuurin taakse - tivi.fi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5HX3puWDZROGRnaDZyX3h4OFVUcjZuTkJMNWw5dEZ6dlIySTVmLXVXS0RxUTc5UkpMQVQxeU1wVVlGaE55TWI4d093M3MtaWRvTnZTUTZNNE9UbEU4eENMTGFZcmgwY1JoSHFSQnN1OGxiaklX?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 20:30:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:34de2cd436db9935779d8885766a6dc4b3c5aa00936a48582c089ea3d8da008d</guid>
+      <description>Whatsappin erinomainen uudistus menossa maksumuurin taakse tivi.fi</description>
+    </item>
+    <item>
+      <title>Tools2Win Introduces AgentLUMA AI Tool for Furniture Retailers - Furniture World Magazine</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5scExBMThuY0VhbzQ3Wm81TF80ZU84X18tZnpqdHZ2UFJPMk41RzdLTjE3UnZ4T0FLZTIzMTA3akVfVXU3b1ZTa0hmOEZUUmEtUE1jOWo5cVAtMjJMdDdXLVJNX1k?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 20:25:34 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:ea7a1852c29208eca3c3935b87feaef825a98124ae91d8b8283134036a5690a5</guid>
+      <description>Tools2Win Introduces AgentLUMA AI Tool for Furniture Retailers Furniture World Magazine</description>
+    </item>
+    <item>
+      <title>CPS introduces tool to block Google AI features - Audacy</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlNYdW9tcHJTbkNLeDk0T2Q2dkNWOVhFUE9uRzhSZEphQlJQSTRMVk82UHh5dmV1T3VpbGdVa3UtNXc4VHpKZmlRWmxsNUFtMjFBa0J6Nmt2NTE1OVZieVFZZDFzWFBaNVJ3WGNuUWFlOEZEUXcwU3lUYmtsLVlIZExvUnB1VnpwQmNnUTRZZTF2R1U?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 20:21:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:bba3e5c456a6736a62b1d32e44352fe888cd872f5f34cfcceaa2714c85fd2350</guid>
+      <media:thumbnail url="https://www.audacy.com/media-library/a-small-group-of-educators-students-and-activists-protest-outside-of-google-offices-on-november-11-2026-in-chicago-illinois.jpg?id=68936064&amp;width=1200&amp;height=600&amp;coordinates=0%2C165%2C0%2C166" />
+      <description>&lt;img src="https://www.audacy.com/media-library/a-small-group-of-educators-students-and-activists-protest-outside-of-google-offices-on-november-11-2026-in-chicago-illinois.jpg?id=68936064&amp;amp;width=1200&amp;amp;height=600&amp;amp;coordinates=0%2C165%2C0%2C166" alt="" /&gt; CPS introduces tool to block Google AI features Audacy</description>
+    </item>
+    <item>
+      <title>How xQc Uses Rage Prompting to Build a Game With AI</title>
+      <link>https://www.youtube.com/shorts/vyXBWkpPApE</link>
+      <pubDate>Tue, 15 Dec 2026 20:16:51 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:8d3de29e193a5cc15e87f2952764fe7e25cee282395a67c3da97e07e4ccab2a1</guid>
+      <media:thumbnail url="https://i3.ytimg.com/vi/vyXBWkpPApE/hqdefault.jpg" />
+      <description>&lt;img src="https://i3.ytimg.com/vi/vyXBWkpPApE/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>Iris OnWatch Launches AI-Powered ScamAssist to Combat Hyper-Personalized Cyber Threats - FF News</title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3JpRVVWbjZHYnRaMkpGOG4zbmRmRXY4eGVQd1JCcHZOcFdqbFEwOGZRel9uZVhIcHl3dTBrdk5PQXNHd3E1eWFOYVJXOWZ2c2JKVmxCYW1fSGtwV0FRbWpYeU5pUXdiWkhXM0FocFkxWXpvRjlXdjhfUXlCTVJobDMyT3l0RkFQRE9xVGdfUG0zUENBNjkycjBnSUxMLUVQX2tyWjE1Tk9yQQ?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 20:16:09 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:aef65c746030b58c59037e203c9c682851850aae85103237361984e95d309fa3</guid>
+      <description>Iris OnWatch Launches AI-Powered ScamAssist to Combat Hyper-Personalized Cyber Threats FF News</description>
+    </item>
+    <item>
+      <title>Telco giant handed massive fine for anti-fraud failures - News24</title>
+      <link>https://news.google.com/rss/articles/CBMinAJBVV95cUxPaXYzNGRPbEgzcmxXUGVfRGF1eHlRaXhqbkp4Y2ZZSVdBU3FKdDVlejVSTEI2eEk3dFVocTRSZmVmbmttU3VQN3IyWmN2QmRsRTczQ2dhcFNkVXJIUTVVUWtrZmx2M0xjdDRaSm5KZ2wtTlhJSlhpaDhOclh5WFZYcHFfVWQ0OC16R0xjS21McW1RSllWSERIdHdkTjk5bUszTTY2NHJGalNhVi1FR2pOVHdtc1RXbUxkeDJXbVQ2N2IxaUZrdGY3OEM2VmNrNlRvSV8ycFk0YzNYLXBlMEZBbWl6TW5GUnFYSlBsQmdDN0NScjg3X200N2Nsb3RWaWJUN29HRmRQUHhKZ3daR3B4eGFVeFUwVUJLLTFpVNIBogJBVV95cUxQbWVLaWNyLWFJTFE4a0N0dmJOTnJmX3ZyVGYwMHFfcEFPT1RCUndzRDRiVHE2ZUVXdjhqeUhVcTd2bUVWeC03WHR3OHV1R0Nrb2piWWNodmxpaUFES0NUaFZ4aW91SUUyYW1wVUlZeWNsZmxac0UxM1pwQ3g2WlR2YlE2dHNoWDZ3X3g0alRqX1QxNTNYQTgwNWk2djZ6WmFnQVFkVWkyZC1VM210dXREOHR2aTNNYWtzQ1gxblN0WVFFM00xOW1vRm1SZHhmWEJoaHFYWU1fRHBLVXdmUFctZHZHSG14Zml4Q1hhQUhRbzljNFVFRlIxMC1Hcm11bGdLZ0dGWld1RFJGbnpEZXRrMmtOMnFKMjNlWFBjb2dhNFRrZw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 20:03:16 GMT</pubDate>
       <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:11a5d7037c2a9deb511ba63f1bc0e18c087a1075ff81da0ea06978cc5c680a7e</guid>
-      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/5nkll9tkoslrecob.webp" />
-      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/5nkll9tkoslrecob.webp" alt="" /&gt; How Orange &amp;amp; SUEZ Recycle Copper as France Switches to Fibre Telco Magazine</description>
+      <guid isPermaLink="false">urn:sha256:2c55f3cea22700593fdd1ec30ee811a99d94eeae51f29034b40a84e99f605b70</guid>
+      <description>Telco giant handed massive fine for anti-fraud failures News24</description>
     </item>
     <item>
-      <title>Telecom Industry Trends 2027: Omdia Predicts $160 Billion AI Investment, Supply Chain Disruption, Sovereign AI and 6G Growth - TelecomLead</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzdsMTlMZ2d0Qm5nSzNfNmtwOFJqRGRLQkZaTlNrWmNxNUZKQ1ljczBPN2N5U3JPMTJSdXYtRndzd2t3UFVoRFJzMmh2aUYtVTJDbG9ZWkFUN0p5bHA2dVhZU1QtcTRTeF8xR3A1Q3ltV1MzVVR3UkU0MW9UTzI4WDNBUXExYTJWdm9sb0s3MGFodGdMczZtclg3c2p6azJDRTA1OUtaNUtBdjUy0gG0AUFVX3lxTE9QZUQ4UmttNWtCQ2FTMkUtMm4wYWtya2pLelh4bGM0TWFvWG82cjBLT0ZUb1RnYmpxdU1jOGUweEtwM0FiQmxZcElTcDFIdnY0R0hfVWxBN29FeUVTNXpMcExrU3Fac25BU1AwLUtaaWJxYWpsSGoyMHhFZEg4RmFKejNVVkVCLVA2dXRabEVRRDZJYlNubzZpRDJISEZ5cThLa2VhelJlNk12aXI1b3U2NHRFYw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 15:34:45 GMT</pubDate>
+      <title>How to Evaluate AI Vendor Safety Claims in the Lab - Lab Manager</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmF1QjBQZDNTU3NEckw1emlvekRrSkhyZ2piVFl4cHk1dUpidDdMUUJXNTV3TWhSd2tJNmwzNVFfckpHYnhzeXdBMjA2UjJabldfZlZwWnZwQ1czSG13R1VfaHhsRmNzMVVmN0thaS1ZM0IwN0RtbEM0cllFdFFEYVBSMFM4WmNuY3h4bk9kYUNJNkFsNnc?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 19:48:19 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=AI%20tool%20OR%20generative%20AI%20tool&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI tool OR generative AI tool</source>
+      <guid isPermaLink="false">urn:sha256:6640321f45f9e1a542cd85259aaaef22be70f99e8ff16b255459440591c7c562</guid>
+      <description>How to Evaluate AI Vendor Safety Claims in the Lab Lab Manager</description>
+    </item>
+    <item>
+      <title>Amdocs and Nvidia expand agentic AI for network operations - RCR Wireless</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE5RU3pocE43c2o1OV9MUE45Vk1JdHRITUlEdUUtenJ1bElsTFE1eDRLY3ZjMFh0T3RuMXFRVnhJM2Rya1RoQXdZNEE2UUxnb0t3Q1JJWE1jR203Sm5BMkIya0JibHBSV0xnSFBqU3lsaW9rY0hRQ2ZiNlIwQkw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 19:40:38 GMT</pubDate>
       <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:717f19b49accab82003074c3463c8033d8fca65424640846e423a93bcebb86fa</guid>
-      <media:thumbnail url="https://telecomlead.com/wp-content/uploads/2024/06/Apple-iPhone-with-AI-features.jpg" />
-      <description>&lt;img src="https://telecomlead.com/wp-content/uploads/2024/06/Apple-iPhone-with-AI-features.jpg" alt="" /&gt; Telecom Industry Trends 2027: Omdia Predicts $160 Billion AI Investment, Supply Chain Disruption, Sovereign AI and 6G Growth TelecomLead</description>
+      <guid isPermaLink="false">urn:sha256:2948dc2f390e25fe5057824300504d79f9274c1e5e43e507c0de2608b1e84775</guid>
+      <media:thumbnail url="https://rcrwireless.com/wp-content/uploads/2026/07/Network-AI-agents.jpg" />
+      <description>&lt;img src="https://rcrwireless.com/wp-content/uploads/2026/07/Network-AI-agents.jpg" alt="" /&gt; Amdocs and Nvidia expand agentic AI for network operations RCR Wireless</description>
+    </item>
+    <item>
+      <title>Suositun kaupan asiakastietoihin murtauduttiin – Näin yhtiö nyt toimii - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE55bHFaazNaRVlkNklLeU1rQ29EUl9aR05RT3lkZmUwWnFXazBYV1ZoTEhRaGZINXloTzA1czJ5RnFKY1FYaUtMbE5SUVdtVFVPcEZnU2ZOWWV5RjI0SjNmWEs1a1k4SzdaVHIxUmVlM2lMMFVX?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 19:30:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:e490d0a1c6ab6f0269cabf98f6e2ac367f79afcdfe78a36c83061d830533c305</guid>
+      <description>Suositun kaupan asiakastietoihin murtauduttiin – Näin yhtiö nyt toimii Tivi</description>
+    </item>
+    <item>
+      <title>When AI Becomes the User: What OpenAI's Skydive Means for Software Developers - ADTmag</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBnUnB1VEN1MWVERkZXZ2lDM2NEYklJQmJUWTJ4MnJFWWVCZWIyT0N0VTljN2hUY19NMmZBd3UzUkU5YmR2Zmo1LVI2ZmRyNlBtTnVDZUlKbVFvWGV0Z3pUQjFxYk56WXpaNmEzaXh2cEdhWWlDenNmcjF3?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 19:05:32 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:1d5f461bc62bec0607f972fdbcb8f2ac1f4f0e6062f79e81b26f98634c026c86</guid>
+      <media:thumbnail url="https://adtmag.com/-/media/ECG/adtmag/Images/New-ADTmag-Image-Folder/Coder-Watching-Robot-Code-Onscreen.jpg" />
+      <description>&lt;img src="https://adtmag.com/-/media/ECG/adtmag/Images/New-ADTmag-Image-Folder/Coder-Watching-Robot-Code-Onscreen.jpg" alt="" /&gt; When AI Becomes the User: What OpenAI&amp;#x27;s Skydive Means for Software Developers ADTmag</description>
+    </item>
+    <item>
+      <title>Rafay Launches Runtime AI Security Ecosystem for Token Factory, Letting AI Operators Apply Trusted Third-Party Guardrails to Both Self-Hosted and Fron - ACROFAN USA</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtZnMzSXB3cXlJSDN1SWRqUDNIV1ZWbGxDT2pGU0VXOVFEelhOa2lhV1AyeEZYa0x4YTU3RHBFcTlJVm04ZjE5T2dxbHVTYXFRYnUzT20yRWJGb0J0?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 18:50:40 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:7319227ae509c0c8a189cb565b49e525297ed9aad6faffd31b99d9db12e6dd65</guid>
+      <description>Rafay Launches Runtime AI Security Ecosystem for Token Factory, Letting AI Operators Apply Trusted Third-Party Guardrails to Both Self-Hosted and Fron ACROFAN USA</description>
+    </item>
+    <item>
+      <title>I Let Grok Bot Run My Day</title>
+      <link>https://www.youtube.com/shorts/JdnGMEeDGjQ</link>
+      <pubDate>Tue, 15 Dec 2026 18:48:07 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:e36b4913e47e1205d739c8ad124d8bc4e0f48ad17ef70ec5e26841a616ca97ae</guid>
+      <media:thumbnail url="https://i3.ytimg.com/vi/JdnGMEeDGjQ/hqdefault.jpg" />
+      <description>&lt;img src="https://i3.ytimg.com/vi/JdnGMEeDGjQ/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>How telecom companies are building trust and resilience in the age of AI agents - ITP.net</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW1EOUVzZFk3WjR4Z0dvZURRX0J3cERBSFNzcnBhWk5NYXl0ZzY4S3dzb0ctTWoxU0gwX2Y5ZzQtV1BkNUp6R2xTZ0cxcjMwcGNvclJzajNMMEFpWEczSUUxd21tNnZqeEMwdUt1WUtkeDNfT1lWQ0lXbVNRVkZQWlpNUkZKN0RlRFNwenViVHdJUGxJSE04MWxvYU1HZFhyZjFFV0VfYw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 18:04:54 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:860eea6d6229c99ec0444b8a97f226949b135a8ea5d2a3022c6cce20573bb1a1</guid>
+      <description>How telecom companies are building trust and resilience in the age of AI agents ITP.net</description>
+    </item>
+    <item>
+      <title>Fine-tuning and serving Open Telco (OTel) models on AWS Trainium - Amazon Web Services (AWS)</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFRVeS02WnNJSVF2MjYtWkYxS3J2bExmMTcxQ2tTU2E2dmc2ZmJaTzZ1ejItNDhOSVlZbkJnd2t6eXh5bDlUSy0wcm5OVkhLSmVIMV9mMTR0NDVHYXpxTU9qSnRIRzNCYkRIcmxiX181RHItMkJUcnhDRGNDb3VHTi1Ic3ctMDFvdXFFajNwNV8zcFFfajlycHpITEx3dEVOWFphNmt3?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 17:18:34 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:335da013f2e30959cf67c17803805b911215b7ffc152b9759093a56127d55afe</guid>
+      <media:thumbnail url="https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/12/14/INDTELECOM-2-featured-image-1121x630.png" />
+      <description>&lt;img src="https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/12/14/INDTELECOM-2-featured-image-1121x630.png" alt="" /&gt; Fine-tuning and serving Open Telco (OTel) models on AWS Trainium Amazon Web Services (AWS)</description>
+    </item>
+    <item>
+      <title>Skylo opens full direct-to-device telco stack to carriers - Telecoms Tech News</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWpVMGtuMkNlaDd5c0l3ZG85M0Y2ZUMzVG8zOUVFc3l1ZXV6T0xhVVFReUIxaDZtRERYME5leURIbm1kQmgycjZNeUt3ZVVMWXhMOGRLWVhnbDVVWXNQX24wcmJkbTh5U0Fmb094U2RTUXF3RC1jTEFjbi1SRThIUklVMVlQQXNNSVQ1Y01Bb0JVOXdHVEozSmx4aXc?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 17:05:08 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:ca932ebf1ad0a013c4048efcda5e8c2f95f694bf2078110b659f6d2bc5953ec5</guid>
+      <media:thumbnail url="https://www.telecomstechnews.com/wp-content/uploads/2026/12/skylo-direct-to-device-telco-satellite-telecoms-resilience-network-connectivity.jpg" />
+      <description>&lt;img src="https://www.telecomstechnews.com/wp-content/uploads/2026/12/skylo-direct-to-device-telco-satellite-telecoms-resilience-network-connectivity.jpg" alt="" /&gt; Skylo opens full direct-to-device telco stack to carriers Telecoms Tech News</description>
+    </item>
+    <item>
+      <title>Agentic AI: From proof of concept to production - TelecomTV</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGFVZGxMVWQ1akRFejcybUFtbF9vcVg3VWxNTXdlR1ZsOUZFc1l1UmwtZzFISkVTTEFnZmZySElYOVVkbE5LZ3l4a1ZSejVZdDFOM25ldXBRWURrRWZpanJnVFhDM2dTTGpUcDVQZDRrcnM5eDBPSW9EcDVlSWcxZFhzcUZmR1cwWFc0c0JQMTF5NzlJX1BMRzIzZTg5aXJ0T2fSAacBQVVfeXFMTVFEV0JYcFJldWZlYUlCeUVnWTRTYUVUSDJLZHRJOHZIRzFYRWY0U0pWNHZnamRiS0IyQWJHZTJLN0RxY1lkVGNoSXBjVGU3TXl0MWk2b1JUWi1CbERTUlIyUGFUaXo5NGpKTVRHY3FjdXFsWC1iNkVoNXUzcVkwTjdram8wemU4bTYzOXUwQXhDZE44Mk9aZ1B0ckdtSkZPYlFEN3NaeW8?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 16:38:27 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:963a1acd4dd0fff96622d5727ba7534c1f66438c9b1590807cae6110c8ae55c8</guid>
+      <media:thumbnail url="https://assets.telecomtv.com/assets/telecomtv/anta-1920-x-1080-22661.jpg?w=1200" />
+      <description>&lt;img src="https://assets.telecomtv.com/assets/telecomtv/anta-1920-x-1080-22661.jpg?w=1200" alt="" /&gt; Agentic AI: From proof of concept to production TelecomTV</description>
+    </item>
+    <item>
+      <title>New AI model made for your PHONE (no WiFi needed!)</title>
+      <link>https://www.youtube.com/shorts/arDChGn9LJI</link>
+      <pubDate>Tue, 15 Dec 2026 16:20:02 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g">Matt Wolfe</source>
+      <guid isPermaLink="false">urn:sha256:e68a752b8cf3950148c1744bf12065f14237a76a0a9fb5218f698211a0264849</guid>
+      <media:thumbnail url="https://i2.ytimg.com/vi/arDChGn9LJI/hqdefault.jpg" />
+      <description>&lt;img src="https://i2.ytimg.com/vi/arDChGn9LJI/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>Hispasat pitches for D2D role as European telco quartet seek satellite partner - Telco Titans</title>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTNxZmJDOC1TY25yVk5sRktiLXpuVkRmOWlrdDhrV25fM2JnMTIxVjQ2LWFycXVGa0M4eS16eHNYcENWTUx4cWxDVTRPaGthYi1BdGV1Zk43WF9GZHlfVFo5ZHAydW1wTnpDem03bTRVUV9JbVNrZ0c4Y3h3WEhRdGYxa1p4S1dDQXk2NXJUbXEtakhlZkpJYWRpNzM5OGdzZXJOT0V0SW9DT0R0OWRiVjdOU204WGZoY3BGdVhhOWtYbUtGQTZrS2tRYw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 16:11:25 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:57314584fead722c1ef1d1aca9baa1a271bc9112f3d7ed273de0123f980d6dec</guid>
+      <media:thumbnail url="https://db8n10t56pnoz.cloudfront.net/Pictures/1024x536/4/5/1/19451_infrahispasat_612268.jpg" />
+      <description>&lt;img src="https://db8n10t56pnoz.cloudfront.net/Pictures/1024x536/4/5/1/19451_infrahispasat_612268.jpg" alt="" /&gt; Hispasat pitches for D2D role as European telco quartet seek satellite partner Telco Titans</description>
+    </item>
+    <item>
+      <title>Skylo Announces Commercial Availability of Its Full D2D Telco Stack - PR Newswire</title>
+      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeVh2dzJzeUVkQ0lJSzYtRlZIUUp3bHd2LW90eEx2VTJ2b212dkdIb2RCMHZ1WXRaZzZYSmRZU0VVUXRrYWFjc29zOTFZYnl6a2Zxd0tWWDhqejFKWnh1VjRLZ05zZldjWmJaQ05qOGxEM2tFOGVwcEZISG92RmZxR2tuYnAySHVJbXVLb3VKTkhienFQWHY4N3VRN01GNkN1WjhtV0ZPZTJHSWU4aEFIdWtNSk91ekNtZHZIakFyazA?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:46fa2645a8812b930b97b1ec99579e2fa454e683cd251a3ddc4e2f31ee8a59a9</guid>
+      <media:thumbnail url="https://mmx.prnewswire.com/media/MS2053540/Skylo-Technologies-logo.jpg?id=OA3130191&amp;p=facebook" />
+      <description>&lt;img src="https://mmx.prnewswire.com/media/MS2053540/Skylo-Technologies-logo.jpg?id=OA3130191&amp;amp;p=facebook" alt="" /&gt; Skylo Announces Commercial Availability of Its Full D2D Telco Stack PR Newswire</description>
+    </item>
+    <item>
+      <title>Mplify Advances Agentic LSO with Contribution to AT&amp;T’s OTel 2.5, Part of GSMA Open Telco AI - The Manila Times</title>
+      <link>https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQTVqUGFudmoxSUFwYjRDMnZvdVpYWGR3aEp0Z0ZPb2ZBeWM1bllaUWV5UG1EMGI4ZzQyTXB2cjN2cTR1R19rQ3hFd19GYnZXV3JhcE45QWhJMFJnb0JCMXNHTFlCU2YxQTVZLUkzWTZYUUJrUUJXbTNQZXJkeWJfNEhpX0I4a212RTdyTi1rRGtBVnpDUF9sVXFBdmxaVGUtWE45bXk1Q0FmVUx2M0Rta19DenJ4Z2l3WXVpcllac3VjdXZjbU82UWhFNGFiUVVadU5RNTdYWFpGR0RfUUJlNnFheEtHa0tPYzkwZW1wOVZ1WTY30gH6AUFVX3lxTE0yNVlscEszWWlvOTVyYmpEUE5uU0pua0dhTlpzWTdxbUI0ajRMRVRVTS11OGdjSmFpcXF5Wjg4Nmdsd0xvaUhnZ0cwN3oyaUE0eC1uSmUtVEk5NmN3TFRJWmY3ZFF0QlFYYmVtbXF5d2dPTTFTVUxYQnVOdFIzMlc1RV9FUFlQSUJEclhjY3hGZUh3cEQ1dGd1MkJiQkdNRElpTEhzTXAyS0djLWpiUUt2RWtJdWJlNUdPTnB2QVJwR1hweDQtc2JONkxuWkFOcHpZU1RKMDU0cF9RdEN0MUFNMEkyMEtUNlpoWHpPVmxvQWQ2eGR5VXc0T0E?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 14:09:15 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:279b5b02556972500bb152d20233a0cf8877bcfe90c0313530a2f29400d63b51</guid>
+      <media:thumbnail url="https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350340.jpg" />
+      <description>&lt;img src="https://www.manilatimes.net/manilatimes/uploads/images/2026/12/15/1350340.jpg" alt="" /&gt; Mplify Advances Agentic LSO with Contribution to AT&amp;amp;T’s OTel 2.5, Part of GSMA Open Telco AI The Manila Times</description>
+    </item>
+    <item>
+      <title>AI use is accelerating. So is the gap between companies. - OpenAI</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 14:03:53 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:219d323ece25941cf4ae9572334aac5b783efeea4e203b5d0b9ef328f637969c</guid>
+      <media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&amp;h=900&amp;fit=fill" />
+      <description>&lt;img src="https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt="" /&gt; AI use is accelerating. So is the gap between companies. OpenAI</description>
+    </item>
+    <item>
+      <title>Pohjois-Koreassa ei ole veroja – Nyt Kim Jong-un keksi ovelan tavan kerätä rahaa - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1FQ0lISUt5a3FFRndnX0UwbWwxN2UwcDg4TDNjbXBtdUZrLUVyZHgtcl9mWVMyOGtST1E0VmV3MjVrYW5ZcUFYeUllWFRkOEZOamxodVc0THVHZkxZVGtuM3F0UDUzbWp3RGUyZXhVNkJpc1Y0?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 12:58:07 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:4eedce3d75e3600a15ff4f893bd449ad1c72874286d312c44f9047b2f8d1a5d9</guid>
+      <description>Pohjois-Koreassa ei ole veroja – Nyt Kim Jong-un keksi ovelan tavan kerätä rahaa Tivi</description>
+    </item>
+    <item>
+      <title>BT &amp; Ciena Switch On UK's First Intercity Quantum-Safe Link - Telco Magazine</title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPbEpPRHUxcjNrZHE0ejJyam5jZ1Z1VUstc2xBNllGUWdSTEQtNlRUTG9GTkMydGpadjRXcjg2d0R0QjFycm1jSEZRNkNlUDVuLUdKZnhqQzFGUFB2ZUZGZzNUTzVEUnFfTkRzdm1ieWtUcjc3SnVFYldOcVFsaEllUzVjLXBIaXlzUVpfZ25ITXQ?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 12:46:34 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:4e142bc80ea7d9d1b8881b1ab1dee9144e481b5562f4dd8e8c5bf05562256abe</guid>
+      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/jwqbr3lb7ysfov9x.webp" />
+      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/jwqbr3lb7ysfov9x.webp" alt="" /&gt; BT &amp;amp; Ciena Switch On UK&amp;#x27;s First Intercity Quantum-Safe Link Telco Magazine</description>
+    </item>
+    <item>
+      <title>Amdocs teams with Nvidia to strengthen specialised telco agents in aOS suite - Telecompaper</title>
+      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHJYYm16ZThZd2x2UUIwR2ZSbDNJSDhJVmtXc0R3TUQ4NWJ0MXdkZk0xRGM4Zi1YNDB0bU8xZUEydVlzb0xsaFJlQnNKUHhQVVE1UnRTZFVpNFFhRmtnNDFjQmZ2dVZVaXNTU1Uta3BlemZmU2Y4VmpMUHJReW5VNVRIZlNGeElZVFRtemRya1ZkanlFd1RqQ1JfYzRHQlMwYU9NSDBkTXlDV2VYT1FOWFloZU4wekxnZ200?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 12:37:24 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:ee9dccaf1595ec726be1235d3efe9c89948d15245c1e8fbbf9e128b524284bd4</guid>
+      <media:thumbnail url="https://ik.imagekit.io/tp/20220202-amdocs-logo.png" />
+      <description>&lt;img src="https://ik.imagekit.io/tp/20220202-amdocs-logo.png" alt="" /&gt; Amdocs teams with Nvidia to strengthen specialised telco agents in aOS suite Telecompaper</description>
+    </item>
+    <item>
+      <title>Vodafone: AI could reinvent the voice call - The Mobile Network</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTdCRHpxc0ExRU1vR2RNZkFNZmc2Z0YzN1dGaWl5UnVHZVdWRkJNRHljYUhPNzBYM2wtSEF3dTVMcHBENjlOcXlhRGZuUDJqVFBEMk92UFlxak1iUHR4LU15SVZHSF9kNzV6bl9STnphR09ab2xsZ3daaTVpT2hzVE1XQnpTQmhY?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 12:35:50 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:b29951cebf25d9202153a790c8ab9d9aa6e02b368662c22718704359a8cbf7ce</guid>
+      <media:thumbnail url="https://the-mobile-network.com/wp-content/uploads/2026/12/Voice-translate.jpg" />
+      <description>&lt;img src="https://the-mobile-network.com/wp-content/uploads/2026/12/Voice-translate.jpg" alt="" /&gt; Vodafone: AI could reinvent the voice call The Mobile Network</description>
+    </item>
+    <item>
+      <title>etisalat group to buy into Iraqi telco iQ group for US$ 85 million - W.Media</title>
+      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUtHNkdCNU5yX2VlNGFjcXZxcWZ1SmstSk5QZDEwNWRXUEctUU9kT21YVzM3Q2J1VE5BMUd6RTZEdzRVajVQTG1yd1dtdDBqdVBwcG1acG9ZY1ZSN1dnY1g3ZXpoZ1kxSmZCNFY4cGRicDhkNEF2M0RYcTN3aU1aa3YzTy1RUk1veVE?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 12:34:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:8e694170801cb6e62b8127d8d803b31a49faa310cf232a53d8a731931f076562</guid>
+      <media:thumbnail url="https://w.media/wp-content/uploads/2026/12/pexels-match-my-vibes-2159462855-41366322-1024x771.jpg" />
+      <description>&lt;img src="https://w.media/wp-content/uploads/2026/12/pexels-match-my-vibes-2159462855-41366322-1024x771.jpg" alt="" /&gt; etisalat group to buy into Iraqi telco iQ group for US$ 85 million W.Media</description>
+    </item>
+    <item>
+      <title>ChatGPT Can Now Control Your Mac by Voice</title>
+      <link>https://www.youtube.com/shorts/-LI-gh0D6vI</link>
+      <pubDate>Tue, 15 Dec 2026 12:00:11 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:6ffdabdaea457f09dfcfc7c89e22d3fd7c0edd41b91f3a996370e8e799991c46</guid>
+      <media:thumbnail url="https://i2.ytimg.com/vi/-LI-gh0D6vI/hqdefault.jpg" />
+      <description>&lt;img src="https://i2.ytimg.com/vi/-LI-gh0D6vI/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>Scott, 41, kysyi tekoälyltä reittiohjeita – Yksi lause johti hengenvaaralliseen pudotukseen - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBDWDVLekJmS2ZFaW5vdFZtU1I1c2pmUG1WWXcwRU5qUnZvazNnQUJBVkxoS1FJRlVWU1pTdVNxaldlZDRCSlI2elRrNzVDMjFPQk5saWVYNjNGSUc2dEw4cXdVczBocWUtdWdZRHNEaExnT0N2?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 11:31:28 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:244a58eeb65a0e08c68583e5414252c2162f8af50359997cd91d7fa9cbe3b1dc</guid>
+      <description>Scott, 41, kysyi tekoälyltä reittiohjeita – Yksi lause johti hengenvaaralliseen pudotukseen Tivi</description>
+    </item>
+    <item>
+      <title>SoftBank unveils AI-native tech vendor unit – AI Innovendor - TelecomTV</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNYzZlR0hiY1VjdU9NY21YV21IaDI5RWdieTMwNVM5X25kYWpBQjJIUVU0T1AxNkxsaE5YU3JZcVg4RklYa1R5NFFOZ0pvYWJRU09JMFdkVW42eUNXNXJnZWczN08tZmFBY3F3ZXlNQnBwSVNlSWpoaVIyV21GT1hjUkh6NENkR0JxS3hnVlZiMHJfTVo3REgySmlzRWw4VlREbldv0gGoAUFVX3lxTE1abXcwWVBXZXFwWkVKV0hnVWVWam41bHFRUW1QWUNHQUFwaUNoSmwtNVI2MDRvZWQ3WEFqQlQ4bVI4SkF4WTZCYXNiclhRQ0VOX29pRnlMaDVtSkVoaGxmUjhGQnVZRmJFNi1LTDh0emtQSzI2LTlLa3dxM1JLMHVfX2UzWHVRa0F6eld5SHBFUGw2NjNwZTkwTlUyRmVfV0lTa0ctNEtrdw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 11:18:45 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
+      <guid isPermaLink="false">urn:sha256:a22196da24ca5a8ae921b8e77b6b2b05f0c343ca47c2f6f159286dbb82310818</guid>
+      <media:thumbnail url="https://assets.telecomtv.com/assets/telecomtv/softbank-corp-20261215-image-mwc27-ai-platformer-gateway-bw-source-softbank-23731.jpg?w=1200" />
+      <description>&lt;img src="https://assets.telecomtv.com/assets/telecomtv/softbank-corp-20261215-image-mwc27-ai-platformer-gateway-bw-source-softbank-23731.jpg?w=1200" alt="" /&gt; SoftBank unveils AI-native tech vendor unit – AI Innovendor TelecomTV</description>
+    </item>
+    <item>
+      <title>Wikipedian kulut räjähtivät 13 miljoonaan – Tässä syy - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1VaUI1cngwT1ByVzMxMmtNcC1ZbGxQSTlicEg5cXhTdGQwS2J2WUttTHZ4ZU9NSTh3NEE1YXdEeVZEWGt4d1ItZTJSTll3b09nUEtLMXRqVkJiSGxXSi1EWFpQY19pWVJraFUtcEtraDc3RnUw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 11:06:44 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:4912ae0f126958e11706fb2dfcc86251e38857173e45427db05a3a2670ac4065</guid>
+      <description>Wikipedian kulut räjähtivät 13 miljoonaan – Tässä syy Tivi</description>
+    </item>
+    <item>
+      <title>Rakuten Symphony and VNPT Sign MoU for Open RAN, OSS &amp; Cloud - Telco Magazine</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPWVJlNXRrS0ZnRXBreFh3VlB3cWc3bXlGRVdSRVZiTVpON0tYTlBmMHZBU2d2OW15TjhSbFpYNXNKZHZhYXNFQWRMcm9SVzlZVlhfODN1ajlIMU1vT0pGTDN2Ym1YdkFLczNzbU02NzhlS2dHOW1uOEszZDM0dU41NU9tYnkwSWhnMk1QcU5yOHJqdw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 10:37:29 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:b9ecaeedbde128dc049d1f2e57b8336f883f23d71d0ebc86a6f9f0f098c3f811</guid>
+      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/uzxpdnlqwxbvtb4h.webp" />
+      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/uzxpdnlqwxbvtb4h.webp" alt="" /&gt; Rakuten Symphony and VNPT Sign MoU for Open RAN, OSS &amp;amp; Cloud Telco Magazine</description>
+    </item>
+    <item>
+      <title>Microsoft myöntää ongelman: Windows 11 -päivitys epäonnistuu osalla koneista - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub2FGRVVvcVh2R1ZGVVhwVHVicHVidVJqRFYxbXZPa0JNTkFBc3c1aHR4b2tsOUc3aTFnblNVYjNmczd5bEFQYldhV2hrUV92amZ3RV95bHp5SmxvY0dkbzFpN183NFVTQXBnQ0hoaThJYkJa?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 10:33:25 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:bbea68755cbdc2d1e2f3319044f623318526ad246e4c6752d4e6462cba31fc39</guid>
+      <description>Microsoft myöntää ongelman: Windows 11 -päivitys epäonnistuu osalla koneista Tivi</description>
+    </item>
+    <item>
+      <title>Apotille uusi ylilääkäri - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZS1ZWSVMyOWg3dEZzY3plaW5sc3JEdXFyT2Y4QjZvQkpjbWZmUHMtQUp4WFRVeExGRHJDOW9iLV85WlRMT2p1MkstZVA1VC1pbFNqallSSmdDOFYyWjhSdW1VSTZHMXBoZ3g1VHRsU2E0U09Y?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 09:45:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:58c6204f8100b0993dafe0147327eee60d7bc05ae03d4af117634e62ab93c562</guid>
+      <description>Apotille uusi ylilääkäri Tivi</description>
+    </item>
+    <item>
+      <title>Tämä tekoäly voi ottaa koko tietokoneen haltuun, mutta Euroopassa sitä ei saa käyttää – Tässä syy - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9CSWlCV1hvbS1EaDIwNTJIQ2dkT3BwRGtLX2ppMll1LUxMTVNNekZGR1VLM3B4dUhQb0hHNUtQYU11c0tOX0V0VHNwY0syYkJLd1dnMTAwQkxENXRKZE4wUlBPSEhLUGVaTS1MeWFQM1lmSzFR?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 08:50:22 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:6819a642fbed87e14847e3b9e07f0e2f7051d934e5b31dbe7b4008e396e5b743</guid>
+      <description>Tämä tekoäly voi ottaa koko tietokoneen haltuun, mutta Euroopassa sitä ei saa käyttää – Tässä syy Tivi</description>
+    </item>
+    <item>
+      <title>Texasin sähköverkko ei kestä datakeskuksia – Hurja luku julki - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcWZCRV9hMHFCelJLSFU3eC0yNGtNcldnRVdLWWVPN0lVallpam9TQzMxVGNIWDU3X1FPTWQ4SVlia1JDS2g2eWpfeWNCSFY4MXd2X2FVQzE3ZHEyUTlWMk1vNmRNVWNGRWVjRDlZQUpMSW9w?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 07:43:52 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:e8672162d903560b17971aa5a1f2345a0b7da962c2f01714615d4c79278009e5</guid>
+      <description>Texasin sähköverkko ei kestä datakeskuksia – Hurja luku julki Tivi</description>
+    </item>
+    <item>
+      <title>Bill Gatesilta hyytävä ennustus ensi vuodelle - Tivi</title>
+      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBOWURQZHAySm5NbGNncDhPZFQ1T0dYbUZQMzl2QzhzYTQwVDZncl9wNjJkTVNOTHFHX3QtaVNyX0VRWEliWFFwM0x2Y1praFpuUHg2YTU4WUhJRUNwQlI3enkybVo2WU5aUXRsZENHX0FleTQ1?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 06:43:25 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
+      <guid isPermaLink="false">urn:sha256:7db628d949be4813332455b5865324f818c281b1212d5274cfdf2d9787183642</guid>
+      <description>Bill Gatesilta hyytävä ennustus ensi vuodelle Tivi</description>
+    </item>
+    <item>
+      <title>How location intelligence can help telcos build smarter networks - ITWeb</title>
+      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQemhRSXJudDljWlJJQ2R1T2FJV1J4STF5WFFvcTZ2bm5LR2JMc3hwZXNxa0VlWGE1VnAtaFNvMUtaUkhLOW5PelRJRUxoalJ1RmJTWHlmTXFBbVJfZ284dEFSVlF1Y2pXaTFPbFpHR1pIV2I1RDhJNmUwd3FHMWRocVlBbWFIaTBQM2NBbTlQcGthZmQxN1pObWxhSk9sWmp5dEs4NmphQk5zYVdOVVRSbnRhZw?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 06:38:00 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:1118fb93be1e4fe9a798bfc7f34293140992c2655730521f0156cff867d6d5eb</guid>
+      <media:thumbnail url="https://www.itweb.co.za/static/pictures/2026/12/Tyler-Sanderson-15Dec2026.jpg" />
+      <description>&lt;img src="https://www.itweb.co.za/static/pictures/2026/12/Tyler-Sanderson-15Dec2026.jpg" alt="" /&gt; How location intelligence can help telcos build smarter networks ITWeb</description>
+    </item>
+    <item>
+      <title>What xQc Gets Right About AI</title>
+      <link>https://www.youtube.com/watch?v=I_DQY3v5Hfo</link>
+      <pubDate>Tue, 15 Dec 2026 06:37:02 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:f91ef3b907962317af77538f3bf6343993a72b69f44b53ea20951d8f6420d438</guid>
+      <media:thumbnail url="https://i2.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg" />
+      <description>&lt;img src="https://i2.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>From Telco to TechCo: Four Predictions Shaping the New Network Economy in 2027 - The Fast Mode</title>
+      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxQejdUSWZQQ1djeFBVLUNHNXBGWEtzeVFOOHlQQlV0cDEzNi1XQjlRTjhuZC10b3VaaHZfODdfLVJyckU4ODR5eVBlR1hTRnBQQi02eFl4VGFEMk5PcHliRXJXR2RnNnNDQ2swMHYzbm5hblVYRlpTRzcydHNwYWFLOTkxTlFnSWhrb00tN1liX3d3YnhITnV1UTJSdmZITlpIWmZ6NFhvUVhyNnkxdjduMUhWOHlsQnphMzRPZTl4Y3BwNnV4?oc=5</link>
+      <pubDate>Tue, 15 Dec 2026 01:22:03 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
+      <guid isPermaLink="false">urn:sha256:06ed054cb891e6f729ff70154c4a1bccddd54329b964926f6269ddcbccca71ef</guid>
+      <media:thumbnail url="https://www.thefastmode.com/media/k2/items/src/69b17ca0dfadbba0ffef7b27c818a3b6.jpg?t=20261215_012106" />
+      <description>&lt;img src="https://www.thefastmode.com/media/k2/items/src/69b17ca0dfadbba0ffef7b27c818a3b6.jpg?t=20261215_012106" alt="" /&gt; From Telco to TechCo: Four Predictions Shaping the New Network Economy in 2027 The Fast Mode</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is WAY Better Than I Expected!</title>
+      <link>https://www.youtube.com/watch?v=SNiOGPa752Q</link>
+      <pubDate>Tue, 15 Dec 2026 00:08:48 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g">Matt Wolfe</source>
+      <guid isPermaLink="false">urn:sha256:1a4a5f37a381fae4504f41f986fbfb66112bd783ed21a858598b7247bb5078c2</guid>
+      <media:thumbnail url="https://i4.ytimg.com/vi/SNiOGPa752Q/hqdefault.jpg" />
+      <description>&lt;img src="https://i4.ytimg.com/vi/SNiOGPa752Q/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>How teams across MIXI build software with Codex - OpenAI</title>
+      <link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40Qi1LbEYzc293QjVDWElKMndVLU5nTElXS3JzaEFBQ1dVam80dmVHYmlzby1KRXZnYlBNb0hJWFZBTW5Tcks0eElPLXJGTUJLSXVRUndzcnd6eFVPU1JVNW9COEhzcDA?oc=5</link>
+      <pubDate>Mon, 14 Dec 2026 23:26:15 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:cc074adab06f0d33a3b5d62bf1973e51250d692036a84bf28c2199a1343f6946</guid>
+      <media:thumbnail url="https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&amp;h=900&amp;fit=fill" />
+      <description>&lt;img src="https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&amp;amp;h=900&amp;amp;fit=fill" alt="" /&gt; How teams across MIXI build software with Codex OpenAI</description>
+    </item>
+    <item>
+      <title>Is Claude Sabotaging Your Work?</title>
+      <link>https://www.youtube.com/shorts/4Zr0Y6hK1TQ</link>
+      <pubDate>Mon, 14 Dec 2026 22:25:48 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:bdd0aafc1f82d3c0fbd9a0df85762eec8b1f7231a3dc874d8ca31a1605d04b10</guid>
+      <media:thumbnail url="https://i1.ytimg.com/vi/4Zr0Y6hK1TQ/hqdefault.jpg" />
+      <description>&lt;img src="https://i1.ytimg.com/vi/4Zr0Y6hK1TQ/hqdefault.jpg" alt="" /&gt; </description>
+    </item>
+    <item>
+      <title>Meta releases Leanified Hoare Logic and open-source AI tools to prove code safety - Crypto Briefing</title>
+      <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE9WeC03TG5JcG0yYXBhYlVMSWVnbXVaUUxzSWgwM0RBVzlneVlaYkxxR0ZEUHU1U0xwa3NhVVJyZW1MZG5HVjdkYk5jZFVKb2Z6dGp5bER0QXpmTjd2UjdiX1lSSXllSXFEVW9tUmUtb0dDRGhIMUV4QQ?oc=5</link>
+      <pubDate>Mon, 14 Dec 2026 22:17:55 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:a363d66079cc034ef952aecb5ec8b8b2a315ead339f5da7948ece358938b41e8</guid>
+      <media:thumbnail url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/14171748/library-meta-releases-leanified-hoare-logic-and-open-source-ai-t.jpg" />
+      <description>&lt;img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/14171748/library-meta-releases-leanified-hoare-logic-and-open-source-ai-t.jpg" alt="" /&gt; Meta releases Leanified Hoare Logic and open-source AI tools to prove code safety Crypto Briefing</description>
+    </item>
+    <item>
+      <title>Code Proof For Everybody - Meta AI</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PQ0dwVTNEU1FZQjZyajhqR1NsS2toSlo4dlFWUkh3cy1XakxGbG9KQmJnRnpWSlhzQVRIaFEtaXR1V3hBRERsaThteUowcjl6VGQ1RGxLS1BzenUxY1RMcldENHE?oc=5</link>
+      <pubDate>Mon, 14 Dec 2026 21:42:22 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:1a4111f1f54b07e8dac35839d74dc94bc821aaaf409c83b792db2f445b418a3b</guid>
+      <media:thumbnail url="https://research.meta.ai/articles/code-proof-for-everybody/social/code-proof-social-v1.webp" />
+      <description>&lt;img src="https://research.meta.ai/articles/code-proof-for-everybody/social/code-proof-social-v1.webp" alt="" /&gt; Code Proof For Everybody Meta AI</description>
+    </item>
+    <item>
+      <title>What Is an AI Token?</title>
+      <link>https://www.youtube.com/shorts/S4__F57bbEg</link>
+      <pubDate>Mon, 14 Dec 2026 20:31:28 GMT</pubDate>
+      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
+      <guid isPermaLink="false">urn:sha256:d4b13b97fc84ba70208aa0c2d78e5f3699448679d2a0fae2198dff26a1728257</guid>
+      <media:thumbnail url="https://i4.ytimg.com/vi/S4__F57bbEg/hqdefault.jpg" />
+      <description>&lt;img src="https://i4.ytimg.com/vi/S4__F57bbEg/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
       <title>This “Evil” AI App Just Raised $70M</title>
@@ -214,30 +564,13 @@
       <description>&lt;img src="https://i4.ytimg.com/vi/3OWGetv_zGk/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
-      <title>Agentic AI: From proof of concept to production - TelecomTV</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGFVZGxMVWQ1akRFejcybUFtbF9vcVg3VWxNTXdlR1ZsOUZFc1l1UmwtZzFISkVTTEFnZmZySElYOVVkbE5LZ3l4a1ZSejVZdDFOM25ldXBRWURrRWZpanJnVFhDM2dTTGpUcDVQZDRrcnM5eDBPSW9EcDVlSWcxZFhzcUZmR1cwWFc0c0JQMTF5NzlJX1BMRzIzZTg5aXJ0T2fSAacBQVVfeXFMTVFEV0JYcFJldWZlYUlCeUVnWTRTYUVUSDJLZHRJOHZIRzFYRWY0U0pWNHZnamRiS0IyQWJHZTJLN0RxY1lkVGNoSXBjVGU3TXl0MWk2b1JUWi1CbERTUlIyUGFUaXo5NGpKTVRHY3FjdXFsWC1iNkVoNXUzcVkwTjdram8wemU4bTYzOXUwQXhDZE44Mk9aZ1B0ckdtSkZPYlFEN3NaeW8?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 15:13:35 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:963a1acd4dd0fff96622d5727ba7534c1f66438c9b1590807cae6110c8ae55c8</guid>
-      <media:thumbnail url="https://assets.telecomtv.com/assets/telecomtv/anta-1920-x-1080-22661.jpg?w=1200" />
-      <description>&lt;img src="https://assets.telecomtv.com/assets/telecomtv/anta-1920-x-1080-22661.jpg?w=1200" alt="" /&gt; Agentic AI: From proof of concept to production TelecomTV</description>
-    </item>
-    <item>
-      <title>Etisalat to snap up 25% stake in Iraqi telco iQ Group - Data Center Dynamics</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZyOUlGRzUtcmI4QXFEbmFwR1lrSERHbkZtNEtzMV9EbTZJVzJhNE1UUXRoaFpjOW1vczZkcEZIRGtDWGtSbHB0Q3BZeUgyS0daOU80VEp0a3B3Y3EzdHB5SVA2dmkzb01YYklOaTk0aF9MS2tHbVlFUTJYcU5MR0JTQXlYUGU5bVdma09LeHBOZEo5QUhEbDlmLXE?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 14:42:05 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:3e0cfe20b46a5ff334c6c2e06493a99286979341fe387cb5a50b5077b363f605</guid>
-      <media:thumbnail url="https://media.datacenterdynamics.com/media/images/etisalat.2e16d0ba.fill-1200x630.jpg" />
-      <description>&lt;img src="https://media.datacenterdynamics.com/media/images/etisalat.2e16d0ba.fill-1200x630.jpg" alt="" /&gt; Etisalat to snap up 25% stake in Iraqi telco iQ Group Data Center Dynamics</description>
-    </item>
-    <item>
-      <title>7 Autonomous Network Workflows Accelerating Telecom AI Adoption Across Japan - VMblog</title>
-      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWJUbUhVbDFIcjFWUm04OGtWUzdzaGxpYUd0eGJOXzRNelV2alF1OWNvbU1ZZE5pTXVVT0RITlFDd0VLUGxUdHktbUpqS01odFhvRTBha3FEalZ4Ynloa2tIRFFLNk01bGZwTVNWOXQ1VXdmWlFKb0pyU0JqaDRSZ2g2NEFjdFM1ZlFseVFNWktIZnlIbk5sa19FVlhxelphWEFibXJRcw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 13:26:39 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:d80c066b66e565cda46dbab41000c491749bad2e76d4315137b4ac9b4c54ea96</guid>
-      <description>7 Autonomous Network Workflows Accelerating Telecom AI Adoption Across Japan VMblog</description>
+      <title>Google Expands Gemini Agent Globally With New AI Coworkers And Enterprise Integrations - Pulse 2.0</title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZzNDNnEyYkdRTFZPMTRpU2R2b0dNYTJ2QlBqZk5uenU3cUJlbERGX3FNZVJNSEFDSVVic2trUkQ4d01WZ1BwLVJpdWVvODVZcmdKcmpxVFVYVnprdDZUa0lVYTNmZUVIMUZ6dUM1X2R4dl9nOEVrZEFvTEt4bUJYNWNBN2s5aDVLN2tJal9jX2YxeVMzMFoyV1FzX29ncVZkR1pKMXRqWGNRZw?oc=5</link>
+      <pubDate>Mon, 14 Dec 2026 14:53:32 GMT</pubDate>
+      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
+      <guid isPermaLink="false">urn:sha256:61c9e7df6c4d75d8939f91b16a45d5c6bf8468e2afe205e06303e0abe6c5b615</guid>
+      <media:thumbnail url="https://cdn.pulse2.com/cdn/2026/12/Google-Logo.jpg" />
+      <description>&lt;img src="https://cdn.pulse2.com/cdn/2026/12/Google-Logo.jpg" alt="" /&gt; Google Expands Gemini Agent Globally With New AI Coworkers And Enterprise Integrations Pulse 2.0</description>
     </item>
     <item>
       <title>TCS Opens London GEC: Betting Europe’s AI Gap Is Its Biggest Opportunity - The Futurum Group</title>
@@ -249,126 +582,6 @@
       <description>&lt;img src="https://futurumgroup.com/wp-content/uploads/2026/12/stock_1487.png" alt="" /&gt; TCS Opens London GEC: Betting Europe’s AI Gap Is Its Biggest Opportunity The Futurum Group</description>
     </item>
     <item>
-      <title>Huawei Launches Pura X Max, Watch Air and Wi-Fi 7 Mesh - Telco Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUZmR3RPSkk2ZzhuLW9GMUZIR1NSbUZ5WlFfaWxFcFZrS3hDanItOVlaMEV6b0lQMUpOQkJLN0F3NmRxVXVtbm9HSGRLalNDNl90ejdfRVdmWHRMMk1kU2Z0OXduVlNQVWR5X2hnN2oxY2Q1RUR0U25CbnF4eTNxRjRIdTAxejZieEVtSg?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 11:46:13 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:d607aa60c599fc439cffc386002679fe06a49f17eece8afac743e609fa0fb2a6</guid>
-      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/qtzbphuyvtewhzdb.webp" />
-      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/qtzbphuyvtewhzdb.webp" alt="" /&gt; Huawei Launches Pura X Max, Watch Air and Wi-Fi 7 Mesh Telco Magazine</description>
-    </item>
-    <item>
-      <title>Lentoyhtiö perui yli 250 lentoa – Syynä Microsoftin häiriö - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1DSVIxZ3pTTmdKSU9ESVhDNUphVzlKV2Y4WF9RQlBvaUYzUl9PQ3JtUnhlbkIyd2RSajdsbXpKSmlUU243UlkyMG5NUnhOUWVIM3N1VV9OWHo3cDM0TmtEc2Q4Ukh3cFUxdXBDTWdIcWpraVJX?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 11:36:21 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:66035b2408a1ab84419ffb315417fa768b8c6a7d5068be4782ed5ed01d03f27d</guid>
-      <description>Lentoyhtiö perui yli 250 lentoa – Syynä Microsoftin häiriö Tivi</description>
-    </item>
-    <item>
-      <title>Why CMA Blocked nexfibre's US$2.6bn Substantial Takeover - Telco Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk81a3dDRjdmMFRyWGwxVTEzZWg2QjF1WS1adEVoZVNBNUxtWVUyLTFXdmNQT051TGk2TkRXaGJCd1RHazhPNndnaVdZVDBTS2tOYU0yTld1cm5NWWNIZ3J1Z2h0Z2F2anBYMGdNQW83Qkk1UFhFTG9ySW11cFhrWDVrOG9XUnRk?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 10:56:30 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:e4dc82adea705f495e639ae3bb6226b461d7161c3ae272b8a29a193709705b2a</guid>
-      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/vcrtsfd3awryu9yr.webp" />
-      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/vcrtsfd3awryu9yr.webp" alt="" /&gt; Why CMA Blocked nexfibre&amp;#x27;s US$2.6bn Substantial Takeover Telco Magazine</description>
-    </item>
-    <item>
-      <title>Yhtiö löysi uuden keinon pysäyttää tekoälyhyökkäykset – Näin nerokas ansa toimii - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1aRGxHSUVwVnJtYjNsWjhuNFlOZ1lEdVE2SGdHY1E1WVFHaDU2c0VxMjl5MldRT3BzWWhLakxLb0NsWHZJYkx4cEdfdGVUMEhxaTdvancxUlRncUVwaVlQZUQ4cVhyVVRueUd1c1NoOGRzTGk0?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 10:22:05 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:56b618c43faabf41cfeea4bd0af3b2a2493f2cea36e5ce973022c475202070e3</guid>
-      <description>Yhtiö löysi uuden keinon pysäyttää tekoälyhyökkäykset – Näin nerokas ansa toimii Tivi</description>
-    </item>
-    <item>
-      <title>The week in AI-native telco (5-11 Dec 2026) - TelecomTV</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZ2MGU0Z0ltNmtDX09yaEp5OUNvQ1l0UWU5bDFzZ2RTZTl4UHBTWk5aaEwzRFZuUGRjUDVoY0JudHRCcFpEaHVKd25rSFU4VG1Vc05FVUE5bDRRcEV1emZhS1dYb0QyWnJyczFGWVlLVUNpSE41eFBUVzVpZEl1Sml3QVlSV3llaU5FUU5B0gGTAUFVX3lxTFBrQ05aTGo1c3NmZ0hoSG9CUTJBeDNyUTY4QTV3cTIySENNZ1g5aEpieFRsM1N1RXRZSlVnZXhNXzRTMUplbXFjLXp5ZFBMdGNQbWU2NkhjRnc3QmZ6X1VGYllPYjQ4clBnZVk5N1pGakpLdlhHWnRnNEZ3Y3lDdEpKa0NmQ3I4bm1BeVBSd1JsMVVJTQ?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 09:38:57 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:342eacf6ec8eee01529531abb92cf150b6658aab2df776527b0595894fe71777</guid>
-      <media:thumbnail url="https://assets.telecomtv.com/assets/telecomtv/want-image-5-11-dec-23726.png?w=1200" />
-      <description>&lt;img src="https://assets.telecomtv.com/assets/telecomtv/want-image-5-11-dec-23726.png?w=1200" alt="" /&gt; The week in AI-native telco (5-11 Dec 2026) TelecomTV</description>
-    </item>
-    <item>
-      <title>Europe Digital Infra: DELTA’s debt win; Equatys’ emergence; telco–towerco politics - Telco Titans</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3UtX0p1X21QUlZZd1ZyNXBVNVFTS0RfQjNRNmQ1dTgtbE5wV2luT1hmZzB4eDNkWUh3OE1TTGNrR19KbXpFLW5WeWVDRUVpMUhzaUZ3MTlCcllSbFhKUVZUMU41NWdYcU1ORm9IM2dXQUkxc3FQY0VmcnA2WS12Q1hhdWxyTHk0MVhwYkFxOFZVV3FKWmlUeUk0MUxWamJ5M0FrZU4wSzE5dm1Xdm5ENTl3TFJndkV2bC1FZHBtY2JwREZzOElWckJB?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 08:54:01 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:a28f0dbaca950238ab07604a2ea90878c5ed51795a3cf1064606172dae028461</guid>
-      <media:thumbnail url="https://db8n10t56pnoz.cloudfront.net/Pictures/1024x536/4/4/0/19440_europeinfra_2612briefing13_614754.jpg" />
-      <description>&lt;img src="https://db8n10t56pnoz.cloudfront.net/Pictures/1024x536/4/4/0/19440_europeinfra_2612briefing13_614754.jpg" alt="" /&gt; Europe Digital Infra: DELTA’s debt win; Equatys’ emergence; telco–towerco politics Telco Titans</description>
-    </item>
-    <item>
-      <title>Investment in Emerald AI, a provider of software that flexibly adjusts AI datacentre power consumption - TelecomTV</title>
-      <link>https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQmxkamNjdHA4aXJ5VjN5eVJOcUFTY29lWmdud29SZWJPcHVSWTEwdUlIYUl4NVVtTFh6N0Z1Zng1WnREVWQ2cXczRGg0ekFiUWtKMnRZaHYzNm4zLUxMNzdPOHlXN1FwM1FqMXZvTEJRQ3BkVWlmR1phQlR4UTBoNkdGa09mTy1oNFppanRLSW9tRjQ3MVJEeW1qLXFHTjhkd19pV2NrbTRfN1NQeDJjVWtVWlhxYTBvcElHWDdfYmhWWGRSWTFsdnVjTG1iN3FGVXB6M2dONVhpZmRRcV9LMkdNRklqelRIbUdUNXZhS21EQ0diYjQ0WTRmQ0s0UdIBgwJBVV95cUxOTjMzMndoazVTbnFKTDJNUlpZUkdoc0U4V3d0bi00MUgtT0NOZjExNk9UYkFkMEN4NlQtQWszSzNhMU1iYWJvVG16R05MYVB2d3Vmck5mdGlzWjAtbC1VSWVMQm01aERBV3hJZ2JGTVR3d3NzdVVCSm1nenRKcU9kbXlFUE9xcDlBZUlfNVlDNnNudm80RkJqeWJyc1Z4M3dSX2JSQzRpbGVIamtCUGtYWG9wOUgzdjBlOTFHeUhPUFhMR1l0SUF0YTZPTVdSTUVZMjM5aWprUlFGSURuQVg0dGVIbFRnVm5EWU5yZkNlZ2kzOUhVanlKaTZsRl9wZVNkNzNn?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 08:38:07 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:6efc1664d79c67791dc0f14ab58c89c79078d44e8f2241869cf38aced14f068d</guid>
-      <media:thumbnail url="https://assets.telecomtv.com/assets/telecomtv/1920x1080-ttv-website-thumbnail-14435.jpg?w=1200" />
-      <description>&lt;img src="https://assets.telecomtv.com/assets/telecomtv/1920x1080-ttv-website-thumbnail-14435.jpg?w=1200" alt="" /&gt; Investment in Emerald AI, a provider of software that flexibly adjusts AI datacentre power consumption TelecomTV</description>
-    </item>
-    <item>
-      <title>Timen vuoden henkilö paljasti erikoisen tapansa – ”Kuulostaa aivan hullulta” - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9sNUdDbmNqajhpQ3JvcWhHM0h6SzJsU1JRVm5aaVMwdUNjclZqakxqcm1EMDBObW45WEZhWmQ4c2o3ZERXTExSX3dHZVlnQWsxN25YLW16SkI1TU5HdHVYVmx1VVh6M3FfOHFTTnFmR3dIc1NE?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 07:01:10 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:3c670b222349b0de07181a7ac20e921840375ae327b314471a942baeec7957b0</guid>
-      <description>Timen vuoden henkilö paljasti erikoisen tapansa – ”Kuulostaa aivan hullulta” Tivi</description>
-    </item>
-    <item>
-      <title>Don’t blame your telco - Newswav</title>
-      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTFBwUWpiWnBaTnAzT1hadFp2UHAwYUp6RG53RjQyODJiWEhhdndqU3ZvbDJfSVRfYklOdndIRlJ6ZmlBWHduOWtfNTk5dnA3SU9nV28yNWs4ZWpKSTlHZnpQS3Q0cm5yLTlwVVdaQUVR?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 06:26:55 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:7ac3d2244a4edf65ceee4b4ded5c82d0ccc4fbe162843ff9f4d006e216860401</guid>
-      <media:thumbnail url="https://cdn.newswav.com/videos/thumbs/1013/26/12/V2612_2aMnYk.jpg" />
-      <description>&lt;img src="https://cdn.newswav.com/videos/thumbs/1013/26/12/V2612_2aMnYk.jpg" alt="" /&gt; Don’t blame your telco Newswav</description>
-    </item>
-    <item>
-      <title>Metalla suuri häiriö – Facebook, Instagram ja Whatsapp kaatuivat - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9DY0ZIcXRrOUxYYlJzcHhuRFRhNm11Z1pSNENja1dqeDRwdjlqaWNDc2RKUDNVRnNPY20tV2tHMmhtR2pzX0lHdXVFVUN4RWEwal9WVG0tZm9BNUctdGQ3UVhuNFhqOHpYLVdqNlFJeV8tc0JP?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 06:19:35 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:d54aafe6d90b295e7e82cb11a0086e8b3bbdf873219ec48cddfaaac4f7396904</guid>
-      <description>Metalla suuri häiriö – Facebook, Instagram ja Whatsapp kaatuivat Tivi</description>
-    </item>
-    <item>
-      <title>SK Telecom AI recommendation research accepted by NeurIPS and CIKM - Telecompaper</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNSjlQY2d2cnpjQkozM015R282VzUwbE5wN3hJSWF3OHlwd0hMRFVrU1RGQ0ZHYUxtSk5QbjUxQm5RQ1dSQTNvX1NIMVVLeEhsT2d2bmV3a2FjVUFDYm9TbG9SVldCRXB2QktjR2tGbE02c1Q5SjFyQ2pVZnBNeFMyMmVPUGN3UnNHTFJZZFh4MFpFWE0yWDh4bnMxSGU4SExYMkZzODIwMVFSYlZQaUE?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 05:44:23 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:a30def1e7ad06c3507692915cc6f6e7c6af251b4e71f4b2eec504023314ad9dd</guid>
-      <media:thumbnail url="https://ik.imagekit.io/tp/20220408-sk-telecom-logo-office.png" />
-      <description>&lt;img src="https://ik.imagekit.io/tp/20220408-sk-telecom-logo-office.png" alt="" /&gt; SK Telecom AI recommendation research accepted by NeurIPS and CIKM Telecompaper</description>
-    </item>
-    <item>
-      <title>Sportshero (ASX:SHO) Climbs 5% as HeroPlay Telco Distribution Agreements Expand Across Southeast Asia - Kalkine</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVEtfOHZsU09nUGFCaG5SVFk5ZjdiVEx6aTJZME00Q0dEUWJES1BXQVdmaHBsZjZqUmpWSzdMWG9EdmkzcExVeHB1NVNqZTJjRTkwVE5OaTZYUk56a1RpUk4weGIxZ2NTT0hOdHVlSl8xdUZVYlFIUE56dWUydVdfUVl4bE5UdXMtTlB2aHlhemh4Ukl5dTJjYThLZTRfZ29QWEZnT2M0aU5sX1Bzdkk2dUk2ZmIzWHdmWFI4dHpVdm55UEhFS1ZsSC1yYnMyUVlLRGc?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 03:35:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:f0ffbd55f33351a0db13df4266510d69533fa2cd13a796175e9e1c6b380dec27</guid>
-      <description>Sportshero (ASX:SHO) Climbs 5% as HeroPlay Telco Distribution Agreements Expand Across Southeast Asia Kalkine</description>
-    </item>
-    <item>
-      <title>Pentanet (ASX:5GG) Lifts 9% After Cloud Gaming and Telco Businesses Post Higher Earnings - Kalkine</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEw5UHg2WmFJVlRyTHBwejg1bmxoNEZwcUFaUWU5SE8ycEtNOEltQ3E1OG5uSVo4NXl1YWJkN3FDY3ZQTTlpajhDa2drRzNHSFJERkVKSGxKUGQtNzFjc3NXbHJibGxib2dILVN5NURIUHMzdDBqaW5BMzNDMVFQRWlvbFJrTWpEN3JORGVGMXZqTXBzdXFLT0hwVE9IR1NKUkhycVNIOV9HLTdwb3JlbTRLQ1dqUnB0dlR1MFJR?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 03:24:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:5b164f7d7930242369ce10d93b90b66d476539cf2144f4f9245eead085f5f891</guid>
-      <description>Pentanet (ASX:5GG) Lifts 9% After Cloud Gaming and Telco Businesses Post Higher Earnings Kalkine</description>
-    </item>
-    <item>
-      <title>Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks - Cyprus Shipping News</title>
-      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY0x3NF94elNXd2pfZGVNcU4wcTJQUS1leU5UZnRIRHhPT2pnWkVIUmFfejlpYjhvS0h6Ti1nOVlWaFl6ejhFckRJR1VMYzRoM2xzVGNmYWNUWXVQc2NycEJkM29iMUlOZWl1UUVWS05UbHZmdnNpMTVZVEF2Qjc5V2s5Q3FNeVdoakpaUF9OV0plLWE2YnhsQlk5c0VCTGZPWEF5SFJwMFk2V0dRVTY2Uk9weFNkNEZsekotVUYwS1dQdDJxMGZsczIzdkJJZ1U1VEVXaEtFM0RJNmdEbTF6bS02dw?oc=5</link>
-      <pubDate>Mon, 14 Dec 2026 03:16:08 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:db0d073cd953b75caf288b111d450a0e71b692ca7b31315272f550eae8f6a53a</guid>
-      <media:thumbnail url="https://cyprusshippingnews.com/wp-content/uploads/2026/12/Nokia-and-SK-Telecom-collaborate-on-RAN-Digital-Twin-using-NVIDIA-technology-to-advance-AI-native-networks.jpg" />
-      <description>&lt;img src="https://cyprusshippingnews.com/wp-content/uploads/2026/12/Nokia-and-SK-Telecom-collaborate-on-RAN-Digital-Twin-using-NVIDIA-technology-to-advance-AI-native-networks.jpg" alt="" /&gt; Nokia and SK Telecom collaborate on RAN Digital Twin using NVIDIA technology to advance AI-native networks Cyprus Shipping News</description>
-    </item>
-    <item>
       <title>Self driving car that’s half the price of Tesla?!</title>
       <link>https://www.youtube.com/shorts/z3k6g6RjQ9g</link>
       <pubDate>Mon, 14 Dec 2026 03:03:22 GMT</pubDate>
@@ -376,14 +589,6 @@
       <guid isPermaLink="false">urn:sha256:1f4bef6349a3b99f64ef1837514b4ba52abf8ad7d26619b75f507c6202425636</guid>
       <media:thumbnail url="https://i3.ytimg.com/vi/z3k6g6RjQ9g/hqdefault.jpg" />
       <description>&lt;img src="https://i3.ytimg.com/vi/z3k6g6RjQ9g/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>Aircall urge businesses to look beyond price when evaluating voice AI - IT Brief Asia</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1pFdkNNZ2tEX2FwSEtMWW82SFZhdkNwaVJtSHFPX0R0YWpxQXMtNVJYdW5pcy1tc2VUdFl4VlF2ODVHQ3VuckNaekg1RmVIcTlabmJYY1owekZtcTJEUWRiVGh5aHdjMlFhN1NGSGczbC1CRmp4RHZUMFRxYUdXZk1PeDRGaU1fbUFpSFVTa0VSUnBockxiaXpyUnk?oc=5</link>
-      <pubDate>Sun, 13 Dec 2026 21:33:48 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:8ef704caef389b055dc08b54c5b9ed57c2cbb067e36bcb47709cd126fc443452</guid>
-      <description>Aircall urge businesses to look beyond price when evaluating voice AI IT Brief Asia</description>
     </item>
     <item>
       <title>Anthropic Is WAY Further Ahead Than We Thought</title>
@@ -413,30 +618,6 @@
       <description>&lt;img src="https://i1.ytimg.com/vi/l0fjieerBMM/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
-      <title>Raju arvio: Leikkaukset ovat roimasti veronkorotuksia haitallisempia - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5zM2NkdVNFX05aWUFBU184N2Z5bEJWVTZGcDloaGoybVQ0OTN3d2g1NGZxWjJxY1I3WFEtOW55Q3d6MEZ1M29ZTDRpQ0ZzVG9FNlZDdFIzMTktM0hOTV9xbm90UmVPT1ZlTzlJSEE3Wnd0TVps?oc=5</link>
-      <pubDate>Sun, 13 Dec 2026 04:30:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:39bec4c62ef06de1cda1003471e531016ecdb5fe0596a685155b8eef7fb047a6</guid>
-      <description>Raju arvio: Leikkaukset ovat roimasti veronkorotuksia haitallisempia Tivi</description>
-    </item>
-    <item>
-      <title>UAE telecom giant du launches new data centre business to power AI expansion - Arabian Business</title>
-      <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxONlRJSnNJUVhIV3EwQTFwVHNpZmZYT3I5Q3NESTdpbDI5cUs1Q1Y3Z3laQzJhTWxMckZPb0Z2a09vR3BTc3pNWXM1U0pGY2s4WG92b3hacXJhT3FUR1Q5NFg3alAtemMtaHhiRmRiRWduZ3pJU3ZSLVZWbEZuaVVscVZJdW5rNnNYQjZJek5UVVBBLTBZY281WmE2bFN3dTlkUmx1emh3V3hBTllwdi1RTklCNVNtTVhsd29CMWJrY2kyNlZMXzQ0?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 19:37:52 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=Telco%20AI%20OR%20Generative%20AI%20Telco%20OR%20Operator%20AI%20OR%20Elisa%20AI%20OR%20DNA%20AI%20OR%20Vodafone%20AI%20OR%20T-Mobile%20AI%20OR%20Verizon%20AI&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">Telco AI</source>
-      <guid isPermaLink="false">urn:sha256:27e8185fdf739757251942f1bc5c0031cfc5a7c2f589bae7d7e2fa58b2e427b4</guid>
-      <description>UAE telecom giant du launches new data centre business to power AI expansion Arabian Business</description>
-    </item>
-    <item>
-      <title>F-35-hävittäjä mystisillä koelennoilla – ”Lisää tappavuutta ja selviytymiskykyä” - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE0xcXFZSFFTeEJSUmZ1RzgteldwT0YxU2tickFxWjVXSVgzMW56Mkw3OVkwWU9HY0ZNSHQ2cmdmQmRBdTZId3cwVU1zSGcwelpHMmFLVHIzNDNzZmxySHhEM1RxTEN5anhCMFZJMmZsaEZwbUp0?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 19:03:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:c2e5fb73b0e5781ea78e379561baa9bd9bf38e7dc93b5b8f244714f126d0c4fe</guid>
-      <description>F-35-hävittäjä mystisillä koelennoilla – ”Lisää tappavuutta ja selviytymiskykyä” Tivi</description>
-    </item>
-    <item>
       <title>I Made These Games With OpenAI’s New Model</title>
       <link>https://www.youtube.com/shorts/FojluAGKOqU</link>
       <pubDate>Sat, 12 Dec 2026 17:47:17 GMT</pubDate>
@@ -444,38 +625,6 @@
       <guid isPermaLink="false">urn:sha256:842827478473f9e59efd4c25c07e28a291169ff9bfb8da9955004b3708c5976b</guid>
       <media:thumbnail url="https://i3.ytimg.com/vi/FojluAGKOqU/hqdefault.jpg" />
       <description>&lt;img src="https://i3.ytimg.com/vi/FojluAGKOqU/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>Venäjä harkitsee erikoiskoneensa lähettämistä Ukrainan droonien ”emäaluksen” jahtiin – Näkee jopa 50 maalia samanaikaisesti - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1ONjdyM1VmRTdpME5DSHM0LVpoUC0zbU5jVUxUZXVQVHFleTRtcC0yc3Vtc01HZWFkcXlodWNTdk9hNXFQeVl1Uk9PczFBazhFcjN6aEFjYmxRWmdQMGdra1l5dGxmZWMwVHhUYTR3NjVwTm14?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 16:40:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:608d94a5adf32e47c5ffd2eb836a6494d4b07914c3879ecaf1d410768456127a</guid>
-      <description>Venäjä harkitsee erikoiskoneensa lähettämistä Ukrainan droonien ”emäaluksen” jahtiin – Näkee jopa 50 maalia samanaikaisesti Tivi</description>
-    </item>
-    <item>
-      <title>Venäjä harkitsee erikoiskoneensa lähettämistä Ukrainan droonien ”emäaluksen” jahtiin – Näkee jopa 50 maalia samanaikaisesti - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnJIRnUzN1VhQURqSjBCMEhMc1c1dDNYb1RvLTVBVU1LakpzZkVtTnN3cE1meEVnNUV1SG8tb05PZ1N6VWdWeUx2QUFjU2o2Sy0xVEFnSk1tMzhQUWVCMHhoWUZCYkxRWVkxTUJJRmJuVlFwdkJsaXUwU3I2WFczbW0yVWVha25TZXJXZQ?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 16:40:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:868688bd85de7b74e9050253b737200154b766b2d84fa450d1e52a27aaf19598</guid>
-      <description>Venäjä harkitsee erikoiskoneensa lähettämistä Ukrainan droonien ”emäaluksen” jahtiin – Näkee jopa 50 maalia samanaikaisesti Tivi</description>
-    </item>
-    <item>
-      <title>Iceye laukaisi kolme satelliittia avaruuteen – Kokonaismäärä jo 87:ssä - Tivi</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE14SFhORmVjaVRDZnFNTnNId3pGeEVHYjhFeFJXRXJ1UkpWNHpqeG9mS1pxTTk4dVo2WWJqUHRqaklUa1c1MDRRV29IUVdtbWpzc3dQQWpqaWdlcDFkTGtScndyVUhrMkN3dzdPUUxEZHV6STJM?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 15:25:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:1ab78d05c81257496c22092d6f598e3128d6c156ba54f061d96c249af4ecf592</guid>
-      <description>Iceye laukaisi kolme satelliittia avaruuteen – Kokonaismäärä jo 87:ssä Tivi</description>
-    </item>
-    <item>
-      <title>Tämä Ferrari tyrmättiin täysin – Tilauskirjat täyttyivät silti - www.tivi.fi</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHV1LW0tdGRoaVQ2Qkh6LU85UDc1YzF6am10aVBpRUQ3NjlsNUNGZzB6TjFpQ1F1WXY1UDVlVG9wRm9EWEJ2cTdpM3JnMTBoXzA1b2tUOXRaVzkzNUtQaW9pcE9UX0UxcmNpdDFHWnNhZTJjMTRKLTBqNHpBNmpJSG1PR3ZvS3A5MUtodw?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 15:15:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=site%3Ativi.fi%20%28AI%20OR%20teko%C3%A4ly%29&amp;hl=fi&amp;gl=FI&amp;ceid=FI:fi">TiVI</source>
-      <guid isPermaLink="false">urn:sha256:be17cd51cdc1ecc605406d94142e4bc85abda1c997520c02c2787ccf116bda75</guid>
-      <description>Tämä Ferrari tyrmättiin täysin – Tilauskirjat täyttyivät silti www.tivi.fi</description>
     </item>
     <item>
       <title>The End of Blender</title>
@@ -505,33 +654,6 @@
       <description>&lt;img src="https://www.popsci.com/wp-content/uploads/2026/12/image_ab63bb.png?quality=85&amp;amp;w=1200" alt="" /&gt; Learn to put Claude AI to work for just $14.97 Popular Science</description>
     </item>
     <item>
-      <title>Elite hackers share how they use unreleased AI models to crack the software you rely on - Business Insider</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFV0NHRyMXFGc3l6S1JhNmZYNEJncnl2V190Z2FXeXB0algxQTdyNHllRzlFTWFxT2lzVERUZmlKd1NEY1hQVTR5ck5qNnplN0FiREFYVGVUblVxUzA3X3VsQVYyVVE2ZjVqSG9DQ2pWdHZhMlE0QzhoUzZ4STZKdVdqWjNWbVZvcWtpQlZ1Q1Y?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:32d552567a67f2ae2455289df63c7232a501811087f5d870c41b5c61f26d439b</guid>
-      <media:thumbnail url="https://i.insider.com/6b1c3c80cc2b68f64e732b03?width=1200&amp;format=jpeg" />
-      <description>&lt;img src="https://i.insider.com/6b1c3c80cc2b68f64e732b03?width=1200&amp;amp;format=jpeg" alt="" /&gt; Elite hackers share how they use unreleased AI models to crack the software you rely on Business Insider</description>
-    </item>
-    <item>
-      <title>Airtel, Verizon &amp; Viasat: This Week's Top Five Telco Stories - Telco Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEF0eHBxdmNhU3dQTFFscFoyZmJtZm8wUDhsYV9UV0w3R2tpUDQ2VW9vSEdsN0lqVnhBWlhMZTF5dlB3ekZVZkJMTTRHaEVvS3RiUEQ2bFNpaUJmX1hkc1FOc3ktVVpVT29IejhuSG1BZ1hqMkkxeHR2bTJsX29RbW43a1V0UV9PWjlkSHdxQQ?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 08:30:00 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:6424c1daee25d64a3ac0801bffcaa638f6ef7c4742cab0b8e2ca3cd1d1fad484</guid>
-      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/hk27yy9cxj6pgvpd.webp" />
-      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/hk27yy9cxj6pgvpd.webp" alt="" /&gt; Airtel, Verizon &amp;amp; Viasat: This Week&amp;#x27;s Top Five Telco Stories Telco Magazine</description>
-    </item>
-    <item>
-      <title>3 AI Software Stocks Investors Are Watching For Enterprise Spending Clues - Yahoo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNiaEt0R0RZNkVwSUZ2cnVvQWNKSWt1OEljN3ppcWw2cWNMc1duVW5hXy1VYWVqRVdkTHRkNktwNm9UZWJRRHNIQzJRNWZvVWI5ajhIa1ZIR0lqUEFYVE1saFpwWDI1NDFreWl2UkFtZTYwUWxHYWl5YWpRTjhIZXE0bDBSOGU2b2NYQXd1ZDl2b1I3X3hIRGZB?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 08:10:55 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:568ac92a7a432e85069b817be1d6a3a9ba97d2f8ede3676657f48c9985b944cd</guid>
-      <media:thumbnail url="https://s.yimg.com/lo/mysterio/api/3d791af94c722870179c4e1b9564a3339373f8f920133d507f2aab8cd2f64d28/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F871af692fc2d5847de076172309213fa.jpg" />
-      <description>&lt;img src="https://s.yimg.com/lo/mysterio/api/3d791af94c722870179c4e1b9564a3339373f8f920133d507f2aab8cd2f64d28/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F871af692fc2d5847de076172309213fa.jpg" alt="" /&gt; 3 AI Software Stocks Investors Are Watching For Enterprise Spending Clues Yahoo Finance</description>
-    </item>
-    <item>
       <title>This is blowing my mind (GPT-6.3 Astra)</title>
       <link>https://www.youtube.com/shorts/-HajZWdnZ-s</link>
       <pubDate>Sat, 12 Dec 2026 02:06:52 GMT</pubDate>
@@ -539,33 +661,6 @@
       <guid isPermaLink="false">urn:sha256:52c13d545e61b1b4bf88fb18139aeff79760d3ddc466470f54cbdceeed824f8b</guid>
       <media:thumbnail url="https://i2.ytimg.com/vi/-HajZWdnZ-s/hqdefault.jpg" />
       <description>&lt;img src="https://i2.ytimg.com/vi/-HajZWdnZ-s/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>Meta (META) Acquires Conductor To Target The Tools Behind AI Coding - Simply Wall St</title>
-      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXAwaGlBNHNiaHNTZEswekJiSm4tRVZTa2JiOF9XMjE0YWQwY3ljV0F3MXZyclo3eU1VREJBRFNWOE9laHlOakFYbDRTSF9VSS1LaGt0VnJnYTF4a09fN0dBbEN1a1kyNkdsMkh2Z1ZLUzZxMTdabGtwN0R4dGh6UmpsbjlnVnpnTk0wT3E5NjUwY1gzZThwejN0MWtuTVpXc2NyaVJadGlZNjJGZjRpWDFDaF9zRDFSNkJuSlpiMTZEMWFiTDlCLVNB0gHPAUFVX3lxTFBsRVU2UkJqU0JUU0RKMm9VNG91ZERVdmZTeHRleExnQVd1MHVHSFkta0dhbTFRdGVxMEtJaHU2eHZKTnhPUWtUQ1VCZVlRZmxrQl9xbFRzVU9HRHRfQ0xVMDExT2xTMHRDZUx1amp4ZkhmN1c0Q0t4TGYyY05fTnRobWc1bG1NS2NKaU10UjE2NjM3Tl9uWVRKUkNBbllkc3c4QW5MQmt0VTVFX01PYUtmZGJNdjBjT3JPTnZFNjE3WWVMY2tJYXp6cjN2UjhQcw?oc=5</link>
-      <pubDate>Sat, 12 Dec 2026 00:15:15 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:b7984ca36d6d3260b21409bd32c851f72c8bbe910a84ff48d508c1857b58915d</guid>
-      <media:thumbnail url="https://images.simplywall.st/asset/article-thumbnail/meta-meta-acquires-conductor-to-target-the-tools-behind-ai-c-name-16x9-v1/1797034515896" />
-      <description>&lt;img src="https://images.simplywall.st/asset/article-thumbnail/meta-meta-acquires-conductor-to-target-the-tools-behind-ai-c-name-16x9-v1/1797034515896" alt="" /&gt; Meta (META) Acquires Conductor To Target The Tools Behind AI Coding Simply Wall St</description>
-    </item>
-    <item>
-      <title>OpenAI Is So Back</title>
-      <link>https://www.youtube.com/watch?v=TcFllBLc8F0</link>
-      <pubDate>Fri, 11 Dec 2026 20:58:35 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:994dad18558a2712d19c28b6f4619849ecc7f8402550bfb863f4d0584f4679d1</guid>
-      <media:thumbnail url="https://i1.ytimg.com/vi/TcFllBLc8F0/hqdefault.jpg" />
-      <description>&lt;img src="https://i1.ytimg.com/vi/TcFllBLc8F0/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>ASTRA 6.3!!!!!</title>
-      <link>https://www.youtube.com/watch?v=udNj8ZVGWgo</link>
-      <pubDate>Fri, 11 Dec 2026 20:23:42 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:bc1afb2ecd0f566ca199f3a157789f0ecfa8bbed28fac6a7d6c49f722df9bddf</guid>
-      <media:thumbnail url="https://i2.ytimg.com/vi/udNj8ZVGWgo/hqdefault.jpg" />
-      <description>&lt;img src="https://i2.ytimg.com/vi/udNj8ZVGWgo/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
       <title>AI News: 5 Things That Blew My Mind This Week</title>
@@ -577,76 +672,13 @@
       <description>&lt;img src="https://i1.ytimg.com/vi/4jnAd8OTUCg/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
-      <title>The Code Got Cheap. Golf Didn't. AI and Golf Software at the PGA Show - AmateurGolf.com</title>
-      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaHZSSDZzaG5MdVo2WmxHR2t0S2RzRWRwNHBWektQb0kxMkptdjkwWUZKMUdVYUNiUlEyLWIwNUptcVZvdnF1Y1V4TWRRdzdlZjhpWnRZU0FMVm80Vko3cHVHX0N1MTRYTmFLNTlKX0NJVXE2aTZQZ29aNEkzUldxdU9mSzJTZm5BSE42SUVIWklwWXVhY0pUYWQ5cW5Yd0Z6TjV4V21YdU8tUy1tY3Y5a01LRVp1eDN5dkZR?oc=5</link>
-      <pubDate>Fri, 11 Dec 2026 17:46:48 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:52d5d7c8864eacad0b1c7cd98ec22e7cdb2dab7e88832509adda7f0ffc9158a5</guid>
-      <media:thumbnail url="https://vypaa6vansgqray4.public.blob.vercel-storage.com/article-images/art_735ad431-4178-4eef-b09f-9020d874784f/0g0n1w0q541q.jpg" />
-      <description>&lt;img src="https://vypaa6vansgqray4.public.blob.vercel-storage.com/article-images/art_735ad431-4178-4eef-b09f-9020d874784f/0g0n1w0q541q.jpg" alt="" /&gt; The Code Got Cheap. Golf Didn&amp;#x27;t. AI and Golf Software at the PGA Show AmateurGolf.com</description>
-    </item>
-    <item>
-      <title>AI just made the worst app of all time</title>
-      <link>https://www.youtube.com/shorts/xl86mSx2A5c</link>
-      <pubDate>Fri, 11 Dec 2026 17:46:37 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:0fc42710676ee4f9652d61ad5224cde0cb0f628144809a9dfb865bdacc27c5c4</guid>
-      <media:thumbnail url="https://i1.ytimg.com/vi/xl86mSx2A5c/hqdefault.jpg" />
-      <description>&lt;img src="https://i1.ytimg.com/vi/xl86mSx2A5c/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>BICS Buys iBASIS for US$116m to Scale Global Connectivity - Telco Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTRrNnU5WkpDSTFwWXBtdVFGLXY2Yy04LVhyY1dpZVpoV2ZpWHE4S1JBQ1pxMllSSlVuVXIzLXVZbUhNcTdINU5ZTTVfWXlOUE5GTlZWdGw0QTE1Tk93ZU1ybmdQeGd5MDZLVldQa0J0MXRUbjhpQUZwODJwWExTWUUwejBDUkVYYS1sRzdITjY?oc=5</link>
-      <pubDate>Fri, 11 Dec 2026 11:17:37 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=TELCO&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">TELCO News-WEB</source>
-      <guid isPermaLink="false">urn:sha256:90b639f8c59def4d5c666b943e65abad70b7844ef1a3627619e1a3226f8281db</guid>
-      <media:thumbnail url="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/qsmcw59uo3qymp6e.webp" />
-      <description>&lt;img src="https://cdn.strapline.io/cdn-cgi/image/f=auto,w=1200/https://cdn.strapline.io/tenantbizclikmedia/images/qsmcw59uo3qymp6e.webp" alt="" /&gt; BICS Buys iBASIS for US$116m to Scale Global Connectivity Telco Magazine</description>
-    </item>
-    <item>
-      <title>AI-native software engineering takes centre stage in UAE banking - Technical Review Middle East</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkhzV01qSko3bTg1ZzFSUXZsSk1EdEctelBqV3VfRkNsYUhFcE9CeHNyNl9SRUt5ckpHcDFpZ0NQM2RaT1R6b2xsZ3QtOFdXTC1Cajg3WHVQMEhCbEpxalEydzd4SGkwSmtVd2ZmV3E3MlNKX0JwU2hUN0FaNVBxVDFSaGRjcnp2VFN0TGFnU3U1Q0lESnVmdTJoZ1hqRko0RGZER0tkaTI?oc=5</link>
-      <pubDate>Fri, 11 Dec 2026 06:40:53 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:48bdce2c18912ac7582d2b47af16e2e393008ce3d19dff03ea0682abafdc8520</guid>
-      <media:thumbnail url="https://technicalreviewmiddleeast.com/" />
-      <description>&lt;img src="https://technicalreviewmiddleeast.com/" alt="" /&gt; AI-native software engineering takes centre stage in UAE banking Technical Review Middle East</description>
-    </item>
-    <item>
-      <title>Intuit Says AI Helped Build Software 40% Faster as It Expands Automation in Tax and Accounting - Yahoo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjBhamFDOE0zVEpWNEhBOXBhVlRvWWM2QUUzSExyaThuUGh5Z1I1cjhaU28xSGJ4WlpGSDZKNUpnaWNBOU5XeW5PWVBDTnBfUVNUZHVsZ2NQWkpYXzlfVW11QVc2czhDWGFzTnkyYjVlSy1Pb3RSUzdseE5VZjA1eUduUk95MlVMeklmVDFENW5HV0ptc3c?oc=5</link>
-      <pubDate>Fri, 11 Dec 2026 04:34:30 GMT</pubDate>
-      <source url="https://news.google.com/rss/search?q=ChatGPT%20OR%20OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20Claude%20OR%20LLM%20OR%20Perplexity%20OR%20Meta%20AI%20OR%20AI%20Tools%20OR%20Enterprise%20AI%20OR%20AI%20in%20Software&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI models</source>
-      <guid isPermaLink="false">urn:sha256:af8e395ba80247064e06ed729f2a583e4da378714cd1a5ef9ce3903903f96e5b</guid>
-      <media:thumbnail url="https://s.yimg.com/lo/mysterio/api/24e54d69cee7753301ad2821d17b43a2353703f3081fb557aa463c0f6ccc1d8b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2Faf4e9083bd4bb06542cb464349fff503.png_up.jpg" />
-      <description>&lt;img src="https://s.yimg.com/lo/mysterio/api/24e54d69cee7753301ad2821d17b43a2353703f3081fb557aa463c0f6ccc1d8b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2Faf4e9083bd4bb06542cb464349fff503.png_up.jpg" alt="" /&gt; Intuit Says AI Helped Build Software 40% Faster as It Expands Automation in Tax and Accounting Yahoo Finance</description>
-    </item>
-    <item>
-      <title>These AI vision models run on your phone</title>
-      <link>https://www.youtube.com/shorts/TGgGQ3T8jiI</link>
-      <pubDate>Thu, 10 Dec 2026 21:40:19 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:4e8e8f567ee4b1aa8a4d235c64e7575b4f810b3f2a5786af00a56bd3612e1943</guid>
-      <media:thumbnail url="https://i1.ytimg.com/vi/TGgGQ3T8jiI/hqdefault.jpg" />
-      <description>&lt;img src="https://i1.ytimg.com/vi/TGgGQ3T8jiI/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
       <title>When not to automate workflows: An enterprise guide - TechTarget</title>
       <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlZ6X1ZENklpSGxXVTBpV0ltWnFFNnB3eEdPY1FzQzl3TWJmUGJiM20xc202WXk2cWtzZU05SGFxa3RSWVJhOVk4U0JhZmpJSldVRjhMSFd3Y0Z6TUU1WFhuX0V2TWdtUkpDbmpVczJKYTBrM2FoU0xhcEJNODlPcXA4Q1EzUm5lUFQySVdlV0JlWVVY?oc=5</link>
-      <pubDate>Thu, 10 Dec 2026 14:39:50 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 14:41:12 GMT</pubDate>
       <source url="https://news.google.com/rss/search?q=Generative%20AI%20Enterprise%20use%20cases&amp;hl=en-US&amp;gl=US&amp;ceid=US:en">AI Enterprise use cases</source>
       <guid isPermaLink="false">urn:sha256:025272102735580b4cb41b70dd6c385d7a62038e433e0ba7cbbd4313e0f5a057</guid>
       <media:thumbnail url="https://imgproxy.divecdn.com/RnxObmtkkqKONSju6QgIgfaKKujBMe4g0KwbMNW5wzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9oYW5kX3N0b3BwaW5nX3JvYm90LmpwZw==.webp" />
       <description>&lt;img src="https://imgproxy.divecdn.com/RnxObmtkkqKONSju6QgIgfaKKujBMe4g0KwbMNW5wzo/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9oYW5kX3N0b3BwaW5nX3JvYm90LmpwZw==.webp" alt="" /&gt; When not to automate workflows: An enterprise guide TechTarget</description>
-    </item>
-    <item>
-      <title>Anthropic NUKED their Agent Instructions (You need to too)</title>
-      <link>https://www.youtube.com/watch?v=wxKtyHbCT1w</link>
-      <pubDate>Thu, 10 Dec 2026 04:09:24 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:1856233ccb8a4f464b574625a3f0fbc81411fee6cef5a46b5e6040530c38ab8e</guid>
-      <media:thumbnail url="https://i4.ytimg.com/vi/wxKtyHbCT1w/hqdefault.jpg" />
-      <description>&lt;img src="https://i4.ytimg.com/vi/wxKtyHbCT1w/hqdefault.jpg" alt="" /&gt; </description>
     </item>
     <item>
       <title>Honest review of the "most realistic" AI ever...</title>
@@ -665,15 +697,6 @@
       <guid isPermaLink="false">urn:sha256:8865e96c47d66ba046607deb52f8d2a83b8ce321542eb3ebfd97d11d99d133bd</guid>
       <media:thumbnail url="https://i3.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg" />
       <description>&lt;img src="https://i3.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg" alt="" /&gt; </description>
-    </item>
-    <item>
-      <title>So AI just BROKE Video Editing... Let's talk about it.</title>
-      <link>https://www.youtube.com/watch?v=FKAAgghZliI</link>
-      <pubDate>Wed, 09 Dec 2026 04:33:20 GMT</pubDate>
-      <source url="https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA">Matthew Berman</source>
-      <guid isPermaLink="false">urn:sha256:0af6b64291ea7e2e8f9806dbb4b63cc1aee1cb6d9a56b7c9af1ae11aa4f7a033</guid>
-      <media:thumbnail url="https://i3.ytimg.com/vi/FKAAgghZliI/hqdefault.jpg" />
-      <description>&lt;img src="https://i3.ytimg.com/vi/FKAAgghZliI/hqdefault.jpg" alt="" /&gt; </description>
     </item>
   </channel>
 </rss>
