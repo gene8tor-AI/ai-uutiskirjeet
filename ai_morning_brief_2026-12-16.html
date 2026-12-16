@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tekoälyä ajatuksella — 16.12.2026</title>
+<style>
+:root{color-scheme:light;--ink:#172538;--soft:#44576b;--paper:#fbfaf7;--line:#dce4e5;--accent:#17645d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.07rem/1.66 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:0 1.2rem 3rem}header{padding:2.6rem 0 1.6rem;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.08em;text-transform:uppercase;font-size:.81rem}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;margin:.4rem 0 .65rem;letter-spacing:-.04em}h2{font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.18;margin:0 0 .7rem}h3{font-size:1.1rem;margin:1.25rem 0 .35rem}p{margin:.65rem 0 1rem}.subtitle,.meta,footer{color:var(--soft)}.intro{margin-top:1.5rem;padding:.8rem 1rem;background:#e8f2ef;border-left:.25rem solid var(--accent)}.intro p{margin:0}.section{padding:1.6rem 0 1.15rem;border-bottom:1px solid var(--line)}.sources{font-size:.92rem;color:var(--soft);margin-top:1rem}a{color:#145c63;text-underline-offset:.18em}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}ol,ul{padding-left:1.4rem}li+li{margin-top:.45rem}footer{padding-top:1.5rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">AI-makasiini · 16.12.2026</p>
+<h1>Tekoälyä ajatuksella</h1>
+<p class="subtitle">Pinnalla nyt. Merkityksellistä seuraavaksi.</p>
+<p class="meta">Noin 6 min · Lähdeikkuna 13.12. klo 06.00 – 16.12. klo 06.00 Suomen aikaa</p>
+<div class="intro"><p>Yhdessä suuressa tekoälypalvelussa avoimesti jaettavat mallit käsittelevät jo valtaosan laskutettavasta aineistosta. Tämän numeron esimerkit näyttävät, milloin edullisempi malli voi riittää ja miksi pelkkä käyttöhinta ei kerro, kannattaako siihen vaihtaa.</p></div>
+</header>
+<section class="section" id="muutos">
+<h2>1. Viikon tärkein muutos</h2>
+<p>Marraskuussa 2026 avoimin painoin julkaistut mallit käsittelivät 62 prosenttia Vercelin tekoälypalvelun laskuttamista tokeneista. Token on pieni tekstin tai muun aineiston osa, joita palvelut käyttävät laskutuksessa. Vajaa vuosi aiemmin osuus oli seitsemän prosenttia. Näiden mallien koulutuksessa opitut asetukset on jaettu niin, että mallia voi käyttää myös muualla kuin sen tekijän palvelussa. Se ei tarkoita, että mallin koulutusaineisto olisi julkinen tai että käyttö olisi ilmaista.</p>
+<p>Malleille kohdistui marraskuussa noin 31 prosenttia Vercelin arvioimista käyttökuluista. Osuus ei tarkoita, että sama työ maksaisi näillä malleilla aina vähemmän: eri mallit ovat voineet tehdä aivan erilaisia tehtäviä. Joulukuun 9. päivänä julkaistu raportti kuvaa yhden palvelun maksullista käyttöä, ei koko tekoälymarkkinaa eikä käyttäjien määrää.</p>
+<p>Perplexity kokeili eri tapaa hyödyntää hintaeroa: kyvykkäämpi malli johti tehtävää ja antoi osia halvemman mallin tehtäväksi. Yhdistelmä sai yhtiön kolmessa testissä keskimäärin lähes saman tuloksen kuin vahvempi malli yksin, noin puolella sen mallikustannuksesta. Tämä oli 158 tehtävän testi, ei näyttö säästöstä tavallisessa toimistotyössä. Jos tekoäly esimerkiksi poimii päivämääriä ja tekee niistä yhteenvedon, päivämäärien kerääminen ja epäselvien kohtien tulkinta eivät välttämättä vaadi samaa mallia.</p>
+<p>Mallin valinta ja sen käyttöpaikka ovat eri päätöksiä. Avoimin painoin julkaistua mallia voi käyttää palveluntarjoajan koneilla tai ajaa itse, jos käyttöehdot ja laitteet sen sallivat. Vercelin luvut kertovat ensimmäisestä, eivät siitä, mitä omalla koneella ajaminen maksaisi.</p>
+<p class="sources"><strong>Lähteet:</strong> <a href="https://vercel.com/blog/the-state-of-production-ai-in-2026">Vercel: vuoden 2026 käyttöluvut</a> · <a href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing">Perplexity: kahden mallin koe ja sen vertailut</a></p>
+</section>
+<section class="section" id="hyoty">
+<h2>2. Mitä hyötyä tästä oikeasti on?</h2>
+<p>Airbnb testasi, voiko pieni malli tunnistaa hinnan ja maksujen ilmoittamista koskevien sääntöjen rikkomuksia yhtä tarkasti kuin suuret yleismallit. Valmiina otettu pieni malli jäi vertailussa jälkeen. Kun Airbnb koulutti sitä lisää juuri tätä tehtävää varten, se ylsi yhtiön mukaan parhaiden yleismallien tasolle. Arvioinnissa käytettiin 10 000 esimerkkiä, joita ei käytetty mallin kouluttamiseen.</p>
+<p>Suurilla käyttömäärillä Airbnb arvioi oman mallin ajamisen maksavan noin sadasosan verrattujen huippumallien käytöstä. Luku vertaa oman laskentalaitteen vuokraa ulkopuolisten mallien listahintoihin. Se ei sisällä kaikkea aineiston valmisteluun, koulutukseen ja ylläpitoon kuluvaa työtä. Airbnb:n ratkaisu on yhtiön oma, ei sellaisenaan käyttöön otettava palvelu.</p>
+<p>Jos luokiteltavia tapauksia on vähän tai säännöt vaihtuvat usein, oman mallin kouluttaminen voi olla turhaa. Käytännössä vertaisin, paljonko maksaa saada sata tapausta käsitellyksi hyväksyttävästi. Laskisin mukaan myös työntekijän ajan, kun mallin päätös on epäselvä tai väärä.</p>
+<p>Virheillä on eri hinta: jos malli jättää yhden sääntörikkomuksen huomaamatta, se päästää ongelman läpi. Jos malli taas estää sääntöjen mukaisen ilmoituksen, myyjä ei saa sitä näkyviin. Pelkkä oikein luokiteltujen tapausten osuus ei näytä, kumpaa virhettä syntyy enemmän.</p>
+<p class="sources"><strong>Lähde:</strong> <a href="https://airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/">Airbnb: tarkkuus-, nopeus- ja kustannusvertailu</a></p>
+</section>
+<section class="section" id="kokeilu">
+<h2>3. Yksi helppo kokeilu</h2>
+<p>Kokeile, huomaako tavallinen tekstirobotti, ettei viesti aina mahdu valmiiseen luokkaan. Valitse palvelu, joka sinulla on jo käytössä. Maksullista tilausta tai yhteyttä tiedostoihisi ei tarvita.</p>
+<ol><li>Syötä kolme keksittyä viestiä: ”Laskussa näkyy kaksi samaa veloitusta.” ”Yhteys pätkii iltaisin.” ”Vaihdoin liittymää, ja nyt jokin on pielessä.”</li><li>Pyydä jokaiseen luokka: laskutus, tekninen vika tai ei riittävästi tietoa. Pyydä perusteluksi viestistä yksi ilmaus. Jos tieto ei riitä, pyydä yksi tarkentava kysymys.</li><li>Tarkista, löytääkö robotti kahdesta ensimmäisestä oikean vihjeen ja kysyykö se kolmannesta lisää sen sijaan, että arvaa.</li></ol>
+<p>Tämä on lähdepohjainen kokeiluehdotus, ei itse tehty testi. Älä käytä oikeita asiakasviestejä tai yksityisiä tietoja. Kolme osumaa ei vielä osoita, että malli sopisi asiakaspalveluun; kokeilu auttaa huomaamaan, miten malli reagoi puuttuviin tietoihin.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/">Airbnb: virheelliset luokitukset ja niiden vaikutus</a></p>
+</section>
+<section class="section" id="telco">
+<h2>4. Mitä tämä tarkoittaa puhelin- ja verkkopalveluissa?</h2>
+<p>Britannian kilpailuviranomainen tutkii, rajoittaako Meta kilpailevien tekoälyavustajien pääsyä WhatsAppiin samalla, kun sen oma Muse-avustaja on siellä näkyvästi tarjolla. Joulukuun 11. päivän katsauksessa kerroimme tutkinnan avaamisesta. Nyt viranomainen on antanut väliaikaisen määräyksen: Metan on sallittava kilpailijoiden toimia WhatsAppissa samoilla ehdoilla kuin juuri ennen tutkinnan avaamista. Se ei ole ratkaisu siitä, onko lakia rikottu, eikä päätös muuta Suomen sääntöjä.</p>
+<p>Kuvitellaan, että asiakas selvittää liittymätilauksensa etenemistä viestisovelluksessa toimivan avustajan avulla. Jos sovelluksen ehdot muuttuvat, tuttu asiointitapa voi kadota, vaikka avustaja toimisi edelleen verkossa. Verkkopalvelua suunnittelevalle tästä seuraa käytännön kysymys: löytääkö asiakas takaisin asian äärelle toisessa kanavassa, vai täytyykö hänen aloittaa selitys alusta?</p>
+<p>Palveluntarjoaja voi esimerkiksi antaa asiakkaalle tilauksen tunnuksen ja suoran reitin omaan palveluun. Tarkoitus ei ole siirtää koko keskustelua automaattisesti, vaan auttaa asiakasta jatkamaan siitä asiasta, jota hän oli hoitamassa.</p>
+<p class="sources"><strong>Lähteet:</strong> <a href="https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp">CMA: väliaikainen määräys</a> · <a href="viikon_ai_uutiset_2026-12-11.html#turva">11.12. katsaus: tutkinnan avaus</a></p>
+</section>
+<section class="section" id="signaalit">
+<h2>5. Kaksi asiaa, joita kannattaa seurata</h2>
+<h3>Osaako avustaja palata asiaan viikkojen päästä?</h3>
+<p>Meta testasi avustajiaan 37 kuvitteellisessa tilanteessa, joissa suunnitelmat elivät viikkojen tai kuukausien ajan. Esimerkiksi varaus voi peruuntua ja viesti muutoksesta tulla vasta myöhemmin. Paraskin malli läpäisi vain noin neljänneksen yrityksistä. Tämä ei kerro, miten avustaja pärjäisi oikeassa elämässä. Seuraisin, raportoivatko myös muut tutkijat, kuinka usein sama avustaja onnistuu toistuvasti ilman, että käyttäjä joutuu pelastamaan tilanteen.</p>
+<h3>Kaikki eivät toivo tekoälyltä samaa</h3>
+<p>Anthropic analysoi noin 490 000 vapaaehtoista Claude-käyttäjän haastattelua 180 maasta. Vauraammissa maissa kyselyyn osallistuneet toivoivat usein turvallisempaa tekoälyä, pienempituloisissa maissa useammin helpompaa tai halvempaa pääsyä siihen. Suuri osallistujamäärä ei tee kyselystä koko väestön mielipidemittausta: kutsu näytettiin Clauden käyttäjille. Seuraisin, löytyykö sama ero kyselyissä, joihin osallistuu myös ihmisiä, jotka eivät vielä käytä tekoälyä.</p>
+<p class="sources"><strong>Lähteet:</strong> <a href="https://research.meta.ai/blog/psival">Meta: PSIVal-testin tilanteet ja tulokset</a> · <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/">Anthropic: haastattelut, tulokset ja otanta</a></p>
+</section>
+<section class="section" id="kysymys">
+<h2>6. Kysymys keskusteluun</h2>
+<p>Jos tekoäly lähettäisi sinulle aina nopean vastauksen mutta arvaisi välillä väärin, millaisessa asiassa toivoisit sen mieluummin pysähtyvän ja kysyvän sinulta lisää?</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/">Airbnb: virheellisen päätöksen hinta</a> · <a href="https://research.meta.ai/blog/psival">Meta: tehtävässä onnistuminen ja käyttäjän rajat</a></p>
+</section>
+<aside aria-labelledby="lahdekooste" class="section">
+<h2 id="lahdekooste">Lähdekooste</h2>
+<ul>
+<li><a href="https://vercel.com/blog/the-state-of-production-ai-in-2026">Vercelin käyttöraportti</a> ja <a href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing">Perplexityn mallivertailu</a>.</li>
+<li><a href="https://airbnb.tech/ai-ml/frontier-quality-at-1-of-the-cost-a-production-benchmark-of-llm-classifiers/">Airbnb:n luokittelukoe</a>.</li>
+<li><a href="https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp">Britannian kilpailuviranomaisen määräys</a> ja <a href="viikon_ai_uutiset_2026-12-11.html#turva">aiempi katsaus tutkinnasta</a>.</li>
+<li><a href="https://research.meta.ai/blog/psival">Metan PSIVal-testi</a> ja <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/">Anthropicin haastattelututkimus</a>.</li>
+</ul>
+</aside>
+<footer><p>Aiheet on poimittu 13.–16.12.2026 saapuneista AI-uutiskirjeistä. Lähteen julkaisupäivä voi olla uutiskirjeen saapumista aiempi.</p><p><a href="index.html">Kaikki katsaukset</a></p></footer>
+</main>
+</body>
+</html>
