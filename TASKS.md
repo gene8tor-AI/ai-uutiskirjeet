@@ -527,3 +527,6 @@ Authority topic35 msg6068; owner main. Preflight: existing gene8tor-AI/ai-uutisk
 ### TASK-HOT-20261213-0750 — SPEC-3.5
 - Preflight: explicit Hotnews request; owner Anna Korpi / gene8tor-AI; existing repo gene8tor-AI/ai-uutiskirjeet and public Pages /ai-uutiskirjeet/hot_news_2026-12-13_0750.html; billing and access unchanged. Public video description and Finnish editorial summary only. Existing approved Private Email route and Notes & ToDo after public verification.
 - Check: source and content, index diff, HTTPS 200 and exact HTML before email. Rollback: bounded revert; sent email cannot be recalled.
+
+### TASK-CYBER-6212 — SPEC-7.1/7.2/9.1
+Anna/main, requested topic35 6212. Existing gene8tor-AI/ai-uutiskirjeet Pages, existing owner billing unchanged. Public Finnish synthesis only; no mailbox data. Verify eight source cards, index diff and live bytes before approved capped link delivery. Rollback: revert bounded revision; email cannot be recalled.
