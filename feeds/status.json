@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18T09:55:31.922100+00:00",
+  "updated": "2026-12-18T16:24:47.925611+00:00",
   "status": "ok",
   "items": 80,
   "sources": [
     {
       "name": "AI tool OR generative AI tool",
       "status": "ok",
-      "eligible": 85
+      "eligible": 79
     },
     {
       "name": "Microsoft | LinkedIn",
@@ -31,12 +31,12 @@
     {
       "name": "Artificial Intelligence",
       "status": "ok",
-      "eligible": 101
+      "eligible": 97
     },
     {
       "name": "AI models",
       "status": "ok",
-      "eligible": 20
+      "eligible": 15
     },
     {
       "name": "Telco AI",
@@ -46,7 +46,7 @@
     {
       "name": "TELCO News-WEB",
       "status": "ok",
-      "eligible": 29
+      "eligible": 36
     },
     {
       "name": "Matt Wolfe",
@@ -55,11 +55,11 @@
     }
   ],
   "images": {
-    "source": 23,
-    "reused": 8,
-    "article": 24,
-    "unavailable": 25,
+    "source": 21,
+    "reused": 10,
+    "article": 25,
+    "unavailable": 24,
     "budget": 0,
-    "withImage": 55
+    "withImage": 56
   }
 }
