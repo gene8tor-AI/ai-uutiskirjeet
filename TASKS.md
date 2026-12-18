@@ -530,3 +530,6 @@ Authority topic35 msg6068; owner main. Preflight: existing gene8tor-AI/ai-uutisk
 
 ### TASK-CYBER-6212 — SPEC-7.1/7.2/9.1
 Anna/main, requested topic35 6212. Existing gene8tor-AI/ai-uutiskirjeet Pages, existing owner billing unchanged. Public Finnish synthesis only; no mailbox data. Verify eight source cards, index diff and live bytes before approved capped link delivery. Rollback: revert bounded revision; email cannot be recalled.
+
+### TASK-WEEK-20261218 — SPEC-7.1/9.1
+Anna requested exact supplied copy only on public gene8tor-AI/ai-uutiskirjeet Pages (main, viikon_ai_uutiset_2026-12-18.html + index). Owner gene8tor-AI, existing billing unchanged. No email. Check text parity, index diff, HTTPS live bytes. Rollback: revert publication commit.
