@@ -533,3 +533,4 @@ Anna/main, requested topic35 6212. Existing gene8tor-AI/ai-uutiskirjeet Pages, e
 
 ### TASK-WEEK-20261218 — SPEC-7.1/9.1
 Anna requested exact supplied copy only on public gene8tor-AI/ai-uutiskirjeet Pages (main, viikon_ai_uutiset_2026-12-18.html + index). Owner gene8tor-AI, existing billing unchanged. No email. Check text parity, index diff, HTTPS live bytes. Rollback: revert publication commit.
+- PASS 2026-12-18: 296b013, all 52 blocks matched, live HTTPS bytes and index link verified.
