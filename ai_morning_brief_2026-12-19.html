@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tekoälyä ajatuksella — 19.12.2026</title>
+<style>
+:root{color-scheme:light;--ink:#172538;--soft:#44576b;--paper:#fbfaf7;--line:#dce4e5;--accent:#17645d}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.07rem/1.66 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:0 1.2rem 3rem}header{padding:2.6rem 0 1.6rem;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.08em;text-transform:uppercase;font-size:.81rem}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;margin:.4rem 0 .65rem;letter-spacing:-.04em}h2{font-size:clamp(1.35rem,4vw,1.9rem);line-height:1.18;margin:0 0 .7rem}h3{font-size:1.1rem;margin:1.25rem 0 .35rem}p{margin:.65rem 0 1rem}.subtitle,.meta,footer{color:var(--soft)}.intro{margin-top:1.5rem;padding:.8rem 1rem;background:#e8f2ef;border-left:.25rem solid var(--accent)}.intro p{margin:0}.section{padding:1.6rem 0 1.15rem;border-bottom:1px solid var(--line)}.sources{font-size:.92rem;color:var(--soft);margin-top:1rem}a{color:#145c63;text-underline-offset:.18em}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}ol,ul{padding-left:1.4rem}li+li{margin-top:.45rem}footer{padding-top:1.5rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">AI-makasiini · 19.12.2026</p>
+<h1>Tekoälyä ajatuksella</h1>
+<p class="subtitle">Pinnalla nyt. Merkityksellistä seuraavaksi.</p>
+<p class="meta">Noin 6 min · Lähdeikkuna 16.12. klo 06.00 – 19.12. klo 06.00 Suomen aikaa</p>
+<div class="intro"><p>Databricks avasi koodia, jonka avulla työpaikan tekoälyavustajat voivat käyttää samoja käsitteitä ja tietolähteitä. Samalla viestisovellus Signalin johtaja varoitti, että avustaja voi saada puhelimessa pääsyn paljon laajempaan tietoon kuin tehtävä vaatii. Hyödyllinen avustaja tarvitsee oikeat tiedot, ei kaikkia tietoja.</p></div>
+</header>
+<section class="section" id="muutos">
+<h2>1. Viikon tärkein muutos</h2>
+<p>Databricks julkaisi ensimmäisen avoimen toteutuksen Unity Ontologysta. Nimestä huolimatta ajatus on arkinen: työpaikka voi määritellä yhdessä paikassa, mitä vaikkapa ”aktiivinen asiakas” tarkoittaa ja mistä luvun saa. Muuten myynnin avustaja voi laskea mukaan kaikki, joilla on voimassa oleva sopimus, ja taloushallinnon avustaja vain ne, joita on laskutettu tällä kuussa. Kumpikin voi laskea oikein ja silti antaa eri vastauksen.</p>
+<p>Uutta on, että Databricks avasi tähän tarkoitetun koodin ensimmäisen version. Yrityksen mukaan määritelmät voi tuoda ja viedä yleisesti käytetyissä muodoissa, ja avustajan pääsy lähdeaineistoon noudattaa käyttäjän oikeuksia. Avoin koodi ei tarkoita avointa pääsyä yrityksen tietoihin. Se ei myöskään vielä osoita, kuinka helppoa määritelmien siirtäminen on toiseen järjestelmään tai pysyvätkö ne ajan tasalla, kun työ muuttuu.</p>
+<p>Signalin johtaja Meredith Whittaker katsoi asiaa käyttäjän puolelta The Vergen haastattelussa 17. joulukuuta. Hän varoitti, että puhelimeen rakennettu tekoälyavustaja voi päästä viestin sisältöön sen jälkeen, kun viesti on jo saapunut käyttäjän laitteelle. Kyse ei ole viestin salauksen murtumisesta matkalla. Whittakerin arvio yksityisyyden heikkenemisestä vuoden tai kahden kuluessa on varoitus siitä, mihin kehitys voi johtaa, ei todettu lopputulos.</p>
+<p>Oma tulkintani: avustajalle kannattaa kertoa ensin, mitä sen pitää ymmärtää, ja vasta sitten päättää, mitä se saa lukea. Asiakasmäärän laskemiseen voi riittää yhteinen määritelmä ja koontiluku. Yksittäisten asiakkaiden viestejä ei siihen tarvita.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai">Databricks: Unity Ontology</a> · <a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption">The Verge: Meredith Whittakerin haastattelu</a></p>
+</section>
+<section class="section" id="hyoty">
+<h2>2. Mitä hyötyä tästä oikeasti on?</h2>
+<p>Thinking Machines Lab avasi selaimessa kokeiltavaksi Inkling Interactionin. Aiemmin yhtiö esitteli idean tutkimusversiona. Nyt sitä voi kokeilla itse: avustaja voi seurata puhetta ja kuvaa samanaikaisesti ja vastata kesken tekemisen sen sijaan, että jokaista kysymystä varten pitäisi pysähtyä. Jos esimerkiksi näytät kahta kaaviota ja sanot ”tämä toinen”, avustajan pitäisi ymmärtää sekä sanat että se, mihin viittaat.</p>
+<p>Yhtiön esittelyt ja omat testit osoittavat, mitä julkaistu versio voi parhaimmillaan tehdä. Ne eivät vielä kerro, sujuuko tavallinen työ nopeammin tai miten usein avustaja puhuu väärällä hetkellä. Käytännössä vertaisin samaa tehtävää kahdella tavalla: montako kertaa piti toistaa asia tai korjata avustajan tulkintaa?</p>
+<p>Selainkokeilu on auki, mutta liitäntä omiin sovelluksiin on vasta valituilla kumppaneilla, ja muille kehittäjille on jonotuslista. Julkistus ei kerro liitännän hintaa. Kokeilusta ei siis voi vielä päätellä, mitä kokonaisen työtehtävän hoitaminen palvelulla maksaisi.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab: julkaisu, esimerkit ja saatavuus</a></p>
+</section>
+<section class="section" id="kokeilu">
+<h2>3. Yksi helppo kokeilu</h2>
+<p>Huomaako tekoäly, että korjasit itseäsi kesken lauseen? Clauden Quick Write on nyt kokeiluvaiheessa Macilla, Windowsilla ja Linuxilla. Se toimii maksuttomalla henkilökohtaisella tilillä ja maksullisilla henkilötilauksilla, mutta ei vielä Team- tai Enterprise-tilauksilla. Tarvitset työpöytäsovelluksen, mikrofonin ja verkkoyhteyden.</p>
+<ol>
+<li>Laita Clauden asetuksista päälle <em>Dictate anywhere</em> ja puheen siistiminen <em>Clean up dictation</em>. Avaa tyhjä tekstitiedosto, älä oikeaa viestiä.</li>
+<li>Pidä asetuksissa näkyvää sanelunäppäintä pohjassa ja sano: ”Nouda paketti torstaina kolmelta – ei sittenkään, perjantaina neljältä. Älä varaa kyytiä.”</li>
+<li>Tarkista, että tekstissä on perjantai ja kello neljä, ja ettei kielto muuttunut käskyksi. Jos joudut korjaamaan tulosta, laske sekin mukaan, kun arvioit sanelun hyötyä.</li>
+</ol>
+<p>Tämä on lähdepohjainen ehdotus, ei itse tehty testi. Käytä vain keksittyä tekstiä äläkä sanele muiden puhetta. Ääni lähetetään palveluun; Anthropic kertoo, ettei ääntä tallenneta, mutta siistitty sanelu voidaan säilyttää tekstinä.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://claude.com/resources/articles/talk-instead-of-type">Anthropic: saatavuus</a> · <a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop">Claude: käyttö ja tietojen käsittely</a></p>
+</section>
+<section class="section" id="telco">
+<h2>4. Mitä tämä tarkoittaa puhelin- ja verkkopalveluissa?</h2>
+<p>Suomalainen Jolla julkisti 18. joulukuuta smartPad-tabletin. Valmistajan mukaan käsialan muuttaminen tekstiksi sekä kokouksen litterointi ja tiivistäminen onnistuvat itse tabletissa. Valinnaiset paikalliset työkalut ovat Jollan mukaan maksuttomia, mutta laite maksaa ennakkotilauksessa 649 euroa. Eri laitteiden tietoja yhdistävä Venho on erillinen, maksullinen palvelu. Ensitoimituksia odotetaan kesällä 2027, joten ominaisuuksia ei pidä vielä pitää käytännössä osoitettuina.</p>
+<p>Ajatellaan asentajaa, joka kirjaa käynnin tiedot kiinteistön kellarissa. Jos muistiinpanojen muuttaminen työlistaksi onnistuu laitteessa ilman verkkoa, asentaja voi tarkistaa listan heti eikä vasta palattuaan yhteyden päähän. Listan lähettämiseen tarvitaan silti yhteys. Tämä on kuviteltu käyttötapaus, ei operaattorin käyttöönotto.</p>
+<p>Verkkopalvelua suunniteltaessa kannattaa siis erottaa kaksi kysymystä: mitä asiakas voi tehdä ilman yhteyttä ja mikä pysähtyy, kun yhteys puuttuu? Ennen hankintaa pyytäisin näyttämään molemmat samassa kokeessa, yhteys pois päältä. Samalla voi tarkistaa, toimiiko käsialan tunnistus sillä kielellä, jota työssä käytetään.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://commerce.jolla.com/pages/smartpad">Jolla: toiminta, hinta ja toimitukset</a> · <a href="https://etn.fi/19645">ETN: julkistus 18.12.</a></p>
+</section>
+<section class="section" id="seurattavat">
+<h2>5. Kaksi asiaa, joita kannattaa seurata</h2>
+<h3>Ketkä pääsevät testaamaan malleja ennen julkaisua?</h3>
+<p>Hugging Facen ja EvalEval-yhteisön kartoitus löysi 72 tekoälyn arviointiin osallistuvaa organisaatiota. Niistä 31:llä oli julkisten tietojen perusteella pääsy malliin ennen julkaisua tai tavallista syvempi pääsy kehittäjän työhön. Näistä 25:n päämaja oli Yhdysvalloissa tai Britanniassa. Luvut kertovat julkisesti dokumentoiduista järjestelyistä, eivät kaikista mahdollisista testeistä. Seuraamisen arvoinen muutos olisi, että myös eri kielten ja paikallisten olojen asiantuntijat saisivat malleja testattavaksi ennen kuin ne tulevat tavalliseen käyttöön.</p>
+<h3>Voiko tekoälytyö jatkua, kun kannettava suljetaan?</h3>
+<p>Perplexity toi maksullisille Pro- ja Max-tileille ohjelmointiavustajan, jonka tehtäviä voi ajaa omalla koneella, etäkoneella tai pilvessä. Kiinnostava jatkokysymys ei ole, saako työn käyntiin, vaan löytyvätkö myöhemmin lähtöaineisto, muutokset ja hyväksyjä. Hyvä merkki olisi ulkopuolinen käyttökokemus, jossa toinen työntekijä pystyy jatkamaan kesken jäänyttä tehtävää ja näkee, mitä avustaja teki hänen poissa ollessaan.</p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://huggingface.co/blog/mapping-evaluation-ecosystem">Hugging Face: arvioijien kartoitus</a> · <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Perplexity: ohjelmointiavustajan julkaisu</a></p>
+</section>
+<section class="section" id="keskustelu">
+<h2>6. Kysymys keskusteluun</h2>
+<p>Kuvittele, että avustaja etsii sinulle sopivaa tapaamisaikaa. Kalenterista sille riittäisivät vapaat ajat, mutta koko kalenterin avaaminen paljastaisi myös tapaamisten nimet ja osallistujat.</p>
+<p><strong>Mikä tieto sinun puhelimessasi pitäisi avata avustajalle aina erillisellä luvalla, vaikka pysyvä pääsy tekisi siitä nopeamman?</strong></p>
+<p class="sources"><strong>Taustalähteet:</strong> <a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption">The Verge: haastattelu avustajien käyttöoikeuksista</a></p>
+</section>
+<footer>
+<h2>Lähdekooste</h2>
+<ul>
+<li><a href="https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai">Databricks: Unity Ontology</a> ja <a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption">The Verge: Signalin johtajan haastattelu</a></li>
+<li><a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab: Inkling Interaction</a></li>
+<li><a href="https://claude.com/resources/articles/talk-instead-of-type">Anthropic: Quick Write</a> ja <a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop">Clauden ohje</a></li>
+<li><a href="https://commerce.jolla.com/pages/smartpad">Jolla: smartPad</a> ja <a href="https://etn.fi/19645">ETN: smartPadin julkistus</a></li>
+<li><a href="https://huggingface.co/blog/mapping-evaluation-ecosystem">Hugging Face: arvioijien kartoitus</a> ja <a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Perplexity for Engineering</a></li>
+</ul>
+<p>Aiheet on valittu 16.–19.12.2026 saapuneista tekoälyuutiskirjeistä. Tuoteominaisuudet ja saatavuus perustuvat julkisiin lähteisiin; kokeilua ei ole tässä toimituksessa testattu käytännössä.</p>
+</footer>
+</main>
+</body>
+</html>
