@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:44:46.296868+00:00",
+  "updated": "2026-12-20T20:13:13.138031+00:00",
   "status": "ok",
   "items": 81,
   "sources": [
@@ -16,7 +16,7 @@
     {
       "name": "TiVI",
       "status": "ok",
-      "eligible": 10
+      "eligible": 20
     },
     {
       "name": "Matthew Berman",
@@ -31,7 +31,7 @@
     {
       "name": "Artificial Intelligence",
       "status": "ok",
-      "eligible": 90
+      "eligible": 93
     },
     {
       "name": "AI models",
@@ -41,12 +41,12 @@
     {
       "name": "Telco AI",
       "status": "ok",
-      "eligible": 22
+      "eligible": 20
     },
     {
       "name": "TELCO News-WEB",
       "status": "ok",
-      "eligible": 35
+      "eligible": 28
     },
     {
       "name": "Matt Wolfe",
@@ -55,11 +55,11 @@
     }
   ],
   "images": {
-    "source": 24,
-    "reused": 24,
-    "article": 12,
-    "unavailable": 21,
+    "source": 28,
+    "reused": 21,
+    "article": 9,
+    "unavailable": 23,
     "budget": 0,
-    "withImage": 60
+    "withImage": 58
   }
 }
