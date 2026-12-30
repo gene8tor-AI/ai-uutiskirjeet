@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T11:01:28.665399+00:00",
+  "updated": "2026-12-30T22:16:35.234136+00:00",
   "status": "ok",
-  "items": 75,
+  "items": 74,
   "sources": [
     {
       "name": "AI tool OR generative AI tool",
-      "status": "failed",
-      "eligible": 0
+      "status": "ok",
+      "eligible": 59
     },
     {
       "name": "Microsoft | LinkedIn",
@@ -15,8 +15,8 @@
     },
     {
       "name": "TiVI",
-      "status": "failed",
-      "eligible": 0
+      "status": "ok",
+      "eligible": 31
     },
     {
       "name": "Matthew Berman",
@@ -31,12 +31,12 @@
     {
       "name": "Artificial Intelligence",
       "status": "ok",
-      "eligible": 96
+      "eligible": 98
     },
     {
       "name": "AI models",
       "status": "ok",
-      "eligible": 6
+      "eligible": 8
     },
     {
       "name": "Telco AI",
@@ -46,20 +46,20 @@
     {
       "name": "TELCO News-WEB",
       "status": "ok",
-      "eligible": 8
+      "eligible": 11
     },
     {
       "name": "Matt Wolfe",
       "status": "ok",
-      "eligible": 4
+      "eligible": 3
     }
   ],
   "images": {
-    "source": 26,
-    "reused": 10,
-    "article": 5,
-    "unavailable": 34,
+    "source": 19,
+    "reused": 11,
+    "article": 14,
+    "unavailable": 30,
     "budget": 0,
-    "withImage": 41
+    "withImage": 44
   }
 }
